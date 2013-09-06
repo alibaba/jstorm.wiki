@@ -19,7 +19,7 @@ Key improvements as follows:.<br />
 <br />Please refer to "changehistory" for details.
 # How to build and deploy?
 Please refer to "deploy" for details.
-# Contributor
+# Contributors
 [@longdafeng(封仲淹)](https://github.com/longdafeng)<br />
 [@tumen(李鑫)](https://github.com/tumen)<br />
 [@muyannian(母延年)](https://github.com/muyannian)<br />
