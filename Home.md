@@ -1,7 +1,5 @@
 JStorm is an implementation of Storm in java.
 
-If you have any question, please contact hustjackie@gmail.com
-
 # Why we develop JStorm?
 Storm is a wonderful product, but it is developed in Clojure,which is not a popular language. 
 And in our company, few guys can fix the bug of Storm, which we already found in zeromq, zookeeper, performance,etc.<br />
@@ -24,3 +22,7 @@ Please refer to "deploy" for details.
 [@tumen(李鑫)](https://github.com/tumen)<br />
 [@muyannian(母延年)](https://github.com/muyannian)<br />
 [@zhouxinxust(周鑫)](https://github.com/zhouxinxust)<br />
+
+# Getting help
+Google Groups: [jstorm-user](https://groups.google.com/forum/#!forum/jstorm-user)<br />
+QQ:228374502
