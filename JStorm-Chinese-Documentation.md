@@ -3,6 +3,7 @@
 * [如何安装](https://github.com/alibaba/jstorm/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)
 * [基本概念](https://github.com/alibaba/jstorm/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
 * [应用例子](https://github.com/alibaba/jstorm/wiki/%E5%BA%94%E7%94%A8%E4%BE%8B%E5%AD%90)
+* [JStorm vs Storm vs flume vs s4](https://github.com/alibaba/jstorm/wiki/JStorm-vs-Storm-vs-flume-vs-S4-%E9%80%89%E5%9E%8B)
 
 #进阶阶段
 * [数据流分流和合并](https://github.com/alibaba/jstorm/wiki/%E6%95%B0%E6%8D%AE%E6%B5%81%E5%88%86%E6%B5%81%E5%92%8C%E5%90%88%E5%B9%B6)
@@ -20,7 +21,6 @@
 * [IBasicBolt vs IRichBolt](https://github.com/alibaba/jstorm/wiki/IBasicBolt-vs-IRichBolt)
 
 # 案例分享
-* [JStorm vs Storm vs flume vs s4](https://github.com/alibaba/jstorm/wiki/JStorm-vs-Storm-vs-flume-vs-S4-%E9%80%89%E5%9E%8B)
 * [多流合并](https://github.com/alibaba/jstorm/wiki/%E5%A4%9A%E6%B5%81%E5%90%88%E5%B9%B6)
 * [双11直播间](https://github.com/alibaba/jstorm/wiki/%E5%8F%8C11%E7%9B%B4%E6%92%AD%E9%97%B4)
 * [管道模型](https://github.com/alibaba/jstorm/wiki/%E7%AE%A1%E9%81%93%E6%A8%A1%E5%9E%8B)
@@ -33,7 +33,6 @@
 * [0.7.1 Change list](https://github.com/alibaba/jstorm/wiki/0.7.1-changelist)
 * [0.9.0 Change list](https://github.com/alibaba/jstorm/wiki/0.9.0-change-list)
 * [ToDo](https://github.com/alibaba/jstorm/wiki/Todo-list)
-
 
 
 
