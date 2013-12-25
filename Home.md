@@ -1,4 +1,4 @@
-
+![jstorm](http://42.121.19.155/jstorm/jstorm.jpg)
 JStorm is a distributed realtime computation system. It is very similar to Storm, but provide a lot of advanced features, at the same time, it is more stable than Storm. 
 
 # Documentation
@@ -8,7 +8,7 @@ English Document and tutorials can be found on the [English JStorm Documentation
 
 
 # Download
-Stable JStorm 0.7.1 
+Stable [JStorm 0.7.1](http://42.121.19.155/jstorm/jstorm-0.7.1.zip) 
 
 # Contributor
 封仲淹([@longdafeng](https://github.com/longdafeng))<br/>
