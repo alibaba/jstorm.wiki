@@ -1,5 +1,4 @@
 
-
 JStorm is a distributed realtime computation system. It is very similar to Storm, but provide a lot of advanced features, at the same time, it is more stable than Storm. 
 
 # Documentation
@@ -12,13 +11,13 @@ English Document and tutorials can be found on the [English JStorm Documentation
 Stable JStorm 0.7.1 
 
 # Contributor
-封仲淹([@longdafeng](https://github.com/longdafeng))
-李鑫([@tumen](https://github.com/tumen))
-母延年([@muyannian](https://github.com/muyannian))
-周鑫(@[@zhouxinxust](https://github.com/zhouxinxust))
-罗实（[@luoshi0801](https://github.com/luoshi0801)）
-陈昱([@cycyyy](https://github.com/cycyyy))
+封仲淹([@longdafeng](https://github.com/longdafeng))<br/>
+李鑫([@tumen](https://github.com/tumen))<br/>
+母延年([@muyannian](https://github.com/muyannian))<br/>
+周鑫(@[@zhouxinxust](https://github.com/zhouxinxust))<br/>
+罗实（[@luoshi0801](https://github.com/luoshi0801)）<br/>
+陈昱([@cycyyy](https://github.com/cycyyy))<br/>
 
 # Getting help
-Google Groups: [jstorm-users](https://groups.google.com/forum/#!forum/jstorm-user)
+Google Groups: [jstorm-user](https://groups.google.com/forum/#!forum/jstorm-user)<br />
 QQ:228374502
