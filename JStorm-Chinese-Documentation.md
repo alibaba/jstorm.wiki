@@ -1,5 +1,5 @@
 # 快速入门
-* 应用场景
+* [概叙 & 应用场景](https://github.com/alibaba/jstorm/wiki/%E6%A6%82%E5%8F%99-&-%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF)
 * 如何安装
 * 基本概念
 * 代码示例
