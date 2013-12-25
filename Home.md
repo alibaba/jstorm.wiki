@@ -1,28 +1,24 @@
-JStorm is an implementation of Storm in java.
 
-# Why we develop JStorm?
-Storm is a wonderful product, but it is developed in Clojure,which is not a popular language. 
-And in our company, few guys can fix the bug of Storm, which we already found in zeromq, zookeeper, performance,etc.<br />
-So, we decided to implement JStorm.
-# What's the status of JStorm?
-Alipay began to use JStorm in May 2013.Till Sep 2013, JStorm in Alipay can handle  
-40TB/3billion messages from other clusters . In some topologies, no message misses.
-# What is the difference between JStorm and Storm?
-Generally, JStorm is an implementation of Storm in java, major client interfaces are the same as that of Storm. 
-Any topology running on Storm can also run on JStorm, no need to modify . <br />
-Key improvements as follows:.<br />
-<br />JStorm is more stable than Storm;
-<br />JStorm is faster than Storm;
-<br />JStorm provides several new and very useful features.
-<br />Please refer to "changehistory" for details.
-# How to build and deploy?
-Please refer to "deploy" for details.
-# Contributors
-[@longdafeng(封仲淹)](https://github.com/longdafeng)<br />
-[@tumen(李鑫)](https://github.com/tumen)<br />
-[@muyannian(母延年)](https://github.com/muyannian)<br />
-[@zhouxinxust(周鑫)](https://github.com/zhouxinxust)<br />
+
+JStorm is a distributed realtime computation system. It is very similar to Storm, but provide a lot of advanced features, at the same time, it is more stable than Storm. 
+
+# Documentation
+Chinese Documentation and tutorials can be found on the [JStorm Chinese Documentation](https://github.com/alibaba/jstorm/wiki/JStorm-Chinese-Documentation).
+
+English Document and tutorials can be found on the [English JStorm Documentation](https://github.com/alibaba/jstorm/wiki/JStorm-English-Documentation)
+
+
+# Download
+Stable JStorm 0.7.1 
+
+# Contributor
+封仲淹([@longdafeng](https://github.com/longdafeng))
+李鑫([@tumen](https://github.com/tumen))
+母延年([@muyannian](https://github.com/muyannian))
+周鑫(@[@zhouxinxust](https://github.com/zhouxinxust))
+罗实（[@luoshi0801](https://github.com/luoshi0801)）
+陈昱([@cycyyy](https://github.com/cycyyy))
 
 # Getting help
-Google Groups: [jstorm-user](https://groups.google.com/forum/#!forum/jstorm-user)<br />
+Google Groups: [jstorm-users](https://groups.google.com/forum/#!forum/jstorm-user)
 QQ:228374502
