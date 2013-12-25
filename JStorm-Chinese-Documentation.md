@@ -12,6 +12,7 @@
 * [Ack 机制](https://github.com/alibaba/jstorm/wiki/Ack-%E6%9C%BA%E5%88%B6)
 * [开发经验总结](https://github.com/alibaba/jstorm/wiki/%E5%BC%80%E5%8F%91%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93)
 * [运维经验总结](https://github.com/alibaba/jstorm/wiki/%E8%BF%90%E7%BB%B4%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93)
+* [源码编译](https://github.com/alibaba/jstorm/wiki/%E7%BC%96%E8%AF%91%E6%BA%90%E7%A0%81)
 
 # API 介绍
 * [调度定制化](https://github.com/alibaba/jstorm/wiki/%E8%B0%83%E5%BA%A6%E5%AE%9A%E5%88%B6%E5%8C%96%E6%8E%A5%E5%8F%A3)
