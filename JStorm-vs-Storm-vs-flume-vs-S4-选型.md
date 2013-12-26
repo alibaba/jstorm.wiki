@@ -1,4 +1,4 @@
-JStorm VS Storm 请参看 JStorm 0.9.0 介绍.ppt
+JStorm VS Storm 请参看 [JStorm 0.9.0 介绍.pptx](http://wenku.baidu.com/view/1d575d4701f69e3143329482.html)
 
 JStorm 比Storm更稳定，更强大，更快， storm上跑的程序，一行代码不变可以运行在jstorm上。
 
