@@ -1,10 +1,9 @@
-
 JStorm VS Storm 请参看 JStorm 0.9.0 介绍.ppt
 
 JStorm 比Storm更稳定，更强大，更快， storm上跑的程序，一行代码不变可以运行在jstorm上。
 
 
-[Flume](http://flume.apache.org/) 主要focus在管道上，将数据从一个数据源传输到另外一个数据源， 系统提供大量现成的插件做通道作用。当然也可以做一些计算和分析，但插件的开发没有jstorm便捷和迅速。
+[Flume](http://flume.apache.org/) 是一个成熟的系统，主要focus在管道上，将数据从一个数据源传输到另外一个数据源， 系统提供大量现成的插件做管道作用。当然也可以做一些计算和分析，但插件的开发没有Jstorm便捷和迅速。
 
 [S4](http://incubator.apache.org/s4/) 就是一个半成品，健壮性还可以，但数据准确性较糟糕，无法保证数据不丢失，这个特性让S4 大受限制，也导致了S4开源很多年，但发展一直不是很迅速。
 
