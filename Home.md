@@ -3,7 +3,7 @@
 JStorm is a distributed realtime computation system. It is very similar to Storm, but provide a lot of advanced features, at the same time, it is more stable than Storm. 
 
 # Documentation
-Chinese Documentation and tutorials can be found on the [JStorm Chinese Documentation](https://github.com/alibaba/jstorm/wiki/JStorm-Chinese-Documentation).
+Chinese Documentation and tutorials can be found on the [中文文档](https://github.com/alibaba/jstorm/wiki/JStorm-Chinese-Documentation).
 
 English Document and tutorials can be found on the [English JStorm Documentation](https://github.com/alibaba/jstorm/wiki/JStorm-English-Documentation)
 
