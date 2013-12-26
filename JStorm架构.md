@@ -8,4 +8,5 @@ JStorm 从设计的角度，就是一个典型的调度系统。
 * ZK 是整个系统中的协调者
 
 具体参考下图：
+
 ![jiagou](http://42.121.19.155/jstorm/architecture.jpg)
