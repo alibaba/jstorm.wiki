@@ -1,4 +1,4 @@
-JStorm VS Storm 请参看 [JStorm 0.9.0 介绍.pptx](http://wenku.baidu.com/view/1d575d4701f69e3143329482.html)
+JStorm VS Storm 请参看 [JStorm 0.9.0 介绍.pptx](http://wenku.baidu.com/view/59e81017dd36a32d7375818b.html)
 
 JStorm 比Storm更稳定，更强大，更快， storm上跑的程序，一行代码不变可以运行在jstorm上。
 
@@ -10,5 +10,4 @@ JStorm 比Storm更稳定，更强大，更快， storm上跑的程序，一行�
 [AKKA](http://akka.io/) 是一个actor模型，也是一个不错的系统，在这个actor模型基本上，你想做任何事情都没有问题，但问题是你需要做更多的工作，topology怎么生成，怎么序列化。数据怎么流（随机，还是group by）等等。
 
 [Spark](http://spark.incubator.apache.org/) 是一个轻量的内存MR， 更偏重批量数据处理
-
 
