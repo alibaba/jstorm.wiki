@@ -4,6 +4,7 @@
 * [基本概念](https://github.com/alibaba/jstorm/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
 * [应用例子](https://github.com/alibaba/jstorm/wiki/%E5%BA%94%E7%94%A8%E4%BE%8B%E5%AD%90)
 * [JStorm vs Storm vs flume vs s4](https://github.com/alibaba/jstorm/wiki/JStorm-vs-Storm-vs-flume-vs-S4-%E9%80%89%E5%9E%8B)
+* [性能测试](https://github.com/alibaba/jstorm/wiki/0.9.0-%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)
 
 #进阶阶段
 * [数据流分流和合并](https://github.com/alibaba/jstorm/wiki/%E6%95%B0%E6%8D%AE%E6%B5%81%E5%88%86%E6%B5%81%E5%92%8C%E5%90%88%E5%B9%B6)
@@ -27,9 +28,10 @@
 
 # FAQ
 * [常见问题](https://github.com/alibaba/jstorm/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
-* 性能优化
+* [性能优化](https://github.com/alibaba/jstorm/wiki/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96)
 
 # 版本管理
+* [测试文档](https://github.com/alibaba/jstorm/tree/master/docs)
 * [0.7.1 Change list](https://github.com/alibaba/jstorm/wiki/0.7.1-changelist)
 * [0.9.0 Change list](https://github.com/alibaba/jstorm/wiki/0.9.0-change-list)
 * [ToDo](https://github.com/alibaba/jstorm/wiki/Todo-list)
