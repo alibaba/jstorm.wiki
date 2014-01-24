@@ -9,9 +9,13 @@ English Document and tutorials can be found on the [English JStorm Documentation
 
 
 # Download
- [JStorm 0.7.1](http://42.121.19.155/jstorm/jstorm-0.7.1.zip) 
+ [JStorm 0.9.1](http://42.121.19.155/jstorm/jstorm-0.9.1.zip) 
 
  [JStorm 0.9.0](http://42.121.19.155/jstorm/jstorm-0.9.0.zip) 
+
+ [JStorm 0.7.1](http://42.121.19.155/jstorm/jstorm-0.7.1.zip) 
+
+
 
 # Contributor
 封仲淹([@longdafeng](https://github.com/longdafeng))<br/>
