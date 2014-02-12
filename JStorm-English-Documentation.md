@@ -40,8 +40,9 @@ Zookeeper installation procedure is not described here
 ## **Deploy JStorm cluster**
 
 ### **Install python 2.6**
-If the current system python version is 2.6 or 2.7, you need not to install python
+If the current system python version is 2.6 or 2.7, you need not to install python.
 Refer python
+
 You can also use https://github.com/utahta/pythonbrew to install python> curl-kL http://xrl.us/pythonbrewinstall | bash -s $HOME/.pythonbrew/etc/bashrc && source $HOME/.pythonbrew/etc/bashrc
 pythonbrew install 2.6.7
 pythonbrew switch 2.6.7
@@ -59,19 +60,29 @@ If you do not have root privileges, or the current user does not have sudo privi
 
 ### **Install Jzmq**
 `git clone git://github.com/nathanmarz/jzmq.git`
+
 `cd jzmq`
+
 `./autogen.sh`
+
 `./configure`
+
 `make`
+
 `make install`
+
 If you do not have root privileges, or the current user does not have sudo privileges, execute "/configure -- Prefix=/home/xxxxx" replace "/configure", /home/xxxx is the installation target directory.
 
 ### **Install JStorm**
 Take jstorm-0.9.1.zip as an example
 `unzip jstorm-0.9.1.zip`
+
 `vi ~/.bashrc`
+
 `export JSTORM_HOME=/XXXXX/XXXX`
+
 `export PATH=$PATH:$JSTORM_HOME/bin`
+
 Configure $ JSTORM_HOME /conf/storm.yaml
 Configuration items:
 storm.zookeeper.servers: zookeeper address.
@@ -85,6 +96,7 @@ topology.enable.classloader: false, classloader disabled by default, if the jar 
 nimbus.groupfile.path: if you need to make resource isolation, for example when you need isolate resource between some departments, such as data warehouse department, technology department, and the wireless department, then you need to enable the grouping feature, set the absolute path to a configuration file, which refer to group_file.ini.
 The operations where jar submitted node:
 `#mkdir ~/.jstorm`
+
 `#cp –f $JSTORM_HOME/conf/storm.yaml ~/.jstorm`
 
 ### **Install JStorm web ui**
@@ -92,12 +104,19 @@ Note: web ui and nimbus can not the same node.
 `mkdir ~/.jstorm cp -f $JSTORM_HOME/conf/storm.yaml ~/.jstorm`
 Download tomcat 7.x (take apache-tomcat-7.0.37 as an example)
 `tar -xzf apache-tomcat-7.0.37.tar.gz`
+
 `cd apache-tomcat-7.0.37`
+
 `cd webapps`
+
 `cp $JSTORM_HOME/jstorm-ui-0.9.0.war ./`
+
 `mv ROOT ROOT.old`
+
 `ln -s jstorm-ui-0.9.0 ROOT`
+
 `cd ../bin`
+
 `./startup.sh`
 
 ### **Start JStorm**
