@@ -318,7 +318,7 @@ IRichBolt {
 }
 ```
 Note:
-* 	Bolt object must inherit serializable, thus requiring all the data structures within the bolt must be serialized.
+* Bolt object must inherit serializable, thus requiring all the data structures within the bolt must be serialized.
 * Bolt can have a constructor, but the constructor is executed only once when submitting the task to create a bolt object, Therefore, initialization can be done here before task is assigned to a specific worker, once completed, the contents of the initialization will bring to each task (because when you submit, bolt object will be serialized to a file, and then bolt object will be deserialized from file when the worker start).
 * prepare action is the initialization action after the task start up.
 * cleanup action is the close action after the task shutdown.
@@ -330,14 +330,12 @@ Note:
 
 Configuration in Maven
 ```
-               <dependency>
-			<groupId>com.alibaba.jstorm</groupId>
-			<artifactId>jstorm-client</artifactId>
-			<version>0.9.0</version>
-			<scope>provided</scope>
-		</dependency> 
-
-
+         <dependency>
+	    <groupId>com.alibaba.jstorm</groupId>
+	    <artifactId>jstorm-client</artifactId>
+	    <version>0.9.0</version>
+	    <scope>provided</scope>
+	 </dependency> 
          <dependency>
             <groupId>com.alibaba.jstorm</groupId>
             <artifactId>jstorm-client-extension</artifactId>
@@ -392,3 +390,67 @@ jstorm jar xxxxxx.jar com.alibaba.xxxx.xx parameter
 * xxxx.jar is packaged jar.
 * com.alibaba.xxxx.xx is the entry of the task class.
 * parameter is the arguments of topology.
+
+# **5、Difference between Storm and JStorm**
+
+**Selection of JStorm/Storm/flume/S4**
+
+JStorm vs Storm please click here([JStorm 0.9.0 介绍.pptx](http://wenku.baidu.com/view/59e81017dd36a32d7375818b.html))
+
+JStorm is more stable, more powerful, faster than Storm, and the program can run on JStorm unchanged if it can be run on the storm.
+[Flume](http://flume.apache.org/)is a mature system that focuses on the pipe, it can transfer data from one data source to another data source, and the system provides a large number of ready-made pipe plugin. Certainly you can also do some calculations and analysis, but the development of plugin is not convenient and fast than JStrom.
+[S4](http://incubator.apache.org/s4/)is a semi-finished products, system robustness is OK, but poor data accuracy, can not guarantee the data not lost, this feature makes the S4 greatly restricted, also is the reason that S4 open for many years, but the development is still slowly.
+[AKKA](http://akka.io/)is an actor model, is also a good system, based on the actor model, you do anything you want, but the problem is that you need to do more work, you should consider that topology how to generate, how to serialization, how data flows (random or group by), and so on.
+[Spark](http://spark.incubator.apache.org/)is a lightweight memory MR, more emphasis on bulk data processing.
+
+# **6、Performance Testing**
+
+**Performance test of JStorm 0.9.0**
+
+JStorm 0.9.0 Performance is very good, the maximum sending speed of a single worker is 110,000 QPS when using netty, when using zeromq, the maximum speed is 120,000 QPS.
+
+**Conclusion**
+
+* JStorm 0.9.0 10% faster than Storm 0.9.0 when using netty and JStorm netty plugin is stable, while the netty plugin of Storm is unstable.
+* In the case of using Zeromq, JStorm 0.9.0 30% faster than Storm 0.9.0.
+
+**Reason**
+
+* Zeromq reduce a memory copy.
+* Increase deserialization thread.
+* Rewrite sampling code, significantly reducing the sampling impact.
+* Ack code optimization.
+* Optimize the performance of the buffer map.
+* Java is more bottom than clojure.
+
+**Testing**
+
+**Testing Example**
+
+Testing example is [https://github.com/longdafeng/storm-examples%20https:/github.com/longdafeng/storm-examples](https://github.com/longdafeng/storm-examples%20https:/github.com/longdafeng/storm-examples)
+
+**Testing Environment**
+
+Five 16 cores, 98G physical machines
+```
+uname -a :
+Linux dwcache1 2.6.32-220.23.1.tb735.el5.x86_64 #1 SMP Tue Aug 14 16:03:04 CST 2012 x86_64 x86_64 x86_64 GNU/Linux
+```
+
+**Testing Results**
+
+JStorm with netty, Spout sending QPS is 110,000
+
+![jstorm.0.9.0.netty](http://42.121.19.155/jstorm/jstorm.0.9.0.netty.jpg)
+
+storm with netty, Spout sending QPS is 100,000 (screenshot is the QPS of upper application, not including the QPS of ack, Spout sending QPS exactly two times of the upper application QPS).
+
+![storm.0.9.0.netty](http://42.121.19.155/jstorm/storm.0.9.0.netty.jpg)
+
+JStorm with zeromq, Spout sending QPS is 120,000
+
+![jstorm.0.9.0.zmq](http://42.121.19.155/jstorm/jstorm.0.9.0.zmq.jpg)
+
+Storm with zeromq, Spout sending QPS is 90,000 (screenshot is the QPS of the upper application, not including the QPS of ack, Spout sending QPS exactly two times of the upper application QPS).
+
+![storm.0.9.0.zmq](http://42.121.19.155/jstorm/storm.0.9.0.zmq.jpg)
