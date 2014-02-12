@@ -1,10 +1,10 @@
 # **1、Description & Scenarios**
 ## **JStorm is a distributed real-time calculation engine.**
-    JStorm system is similar to Hadoop MapReduce，user just need to implement specified interface and submit the task to JStorm system. The system will run up this task by 7*24 hours, once a worker accident happened, the dispatcher will assign a new worker to replace the failed worker immediately.
+JStorm system is similar to Hadoop MapReduce，user just need to implement specified interface and submit the task to JStorm system. The system will run up this task by 7*24 hours, once a worker accident happened, the dispatcher will assign a new worker to replace the failed worker immediately.
 Therefore, from the application point of view, JStorm is a distributed application which complies with a programming specification. From the system point of view, JStorm is a scheduling system similar to MapReduce. From the data point of view, JStorm is a mechanism based on message processing pipeline. 
 Real-time computing is the hottest direction in the field of big data. On the one hand, people’s demanding for data is becoming higher and higher, on the other hand, real-time requirements are getting faster and faster, the traditional Hadoop MapReduce gradually can not meet the demand. Thus, demand of Real-time computing continues to grow in this area.
 ## **Advantages**
-    There are many real-time calculation engines before Storm and JStorm, but the Storm and JStorm occupied the entire market since they appeared. The advantages are below:
+There are many real-time calculation engines before Storm and JStorm, but the Storm and JStorm occupied the entire market since they appeared. The advantages are below:
 * Quick development, simple interface, easy to use. To develop a good scalability application,  without thinking about the bottom rpc, redundancy between the worker, data distribution, user just to observe the programming specifications of Topology, Spout and Bolt.
 * Excellent scalability, you can get a linear expansion performance by configure concurrent item directly.
 * Robust, the scheduler will automatically assign a new worker to replace invalid worker when the worker fails or machine break down.
@@ -48,21 +48,21 @@ Note that,  if the current system is a 64-bit system, you need to download java 
 `sudo make install`
 `sudo ldconfig`
 If you do not have root privileges, or the current user does not have sudo privileges, execute "/configure -- Prefix=/home/xxxxx" replace "/configure", /home/xxxx is the installation target directory.
-Install Jzmq
-git clone git://github.com/nathanmarz/jzmq.git
-cd jzmq
-./autogen.sh
-./configure
-make
-make install
+**Install Jzmq**
+`git clone git://github.com/nathanmarz/jzmq.git`
+`cd jzmq`
+`./autogen.sh`
+`./configure`
+`make`
+`make install`
 If you do not have root privileges, or the current user does not have sudo privileges, execute "/configure -- Prefix=/home/xxxxx" replace "/configure", /home/xxxx is the installation target directory.
-Install JStorm
+**Install JStorm**
 Take jstorm-0.9.1.zip as an example
-unzip jstorm-0.9.1.zip
-vi ~/.bashrc
-export JSTORM_HOME=/XXXXX/XXXX
-export PATH=$PATH:$JSTORM_HOME/bin
-Configure $ JSTORM_HOME / conf / storm.yaml
+`unzip jstorm-0.9.1.zip`
+`vi ~/.bashrc`
+`export JSTORM_HOME=/XXXXX/XXXX`
+`export PATH=$PATH:$JSTORM_HOME/bin`
+Configure $ JSTORM_HOME /conf/storm.yaml
 Configuration items:
 storm.zookeeper.servers: zookeeper address
 nimbus.host: nimbus address
@@ -73,21 +73,21 @@ supervisor.slots.ports: supervisor provided a list of ports, be careful not to c
 supervisor.disk.slot: providing data directory, when a machine has more than one disk, the disk can provide read and write slot, easy to heavy IO operation application.
 topology.enable.classloader: false, classloader disabled by default, if the jar of application and JStorm depend on conflicts, for example, application use thrift9, but JStorm use thrift7, then you need to enable this configure item.
 nimbus.groupfile.path: if you need to make resource isolation, for example when you need isolate resource between some departments, such as data warehouse department, technology department, and the wireless department, then you need to enable the grouping feature, set the absolute path to a configuration file, which refer to group_file.ini.
-The operation where jar submitted node:
+The operations where jar submitted node:
 #mkdir ~/.jstorm
 #cp –f $JSTORM_HOME/conf/storm.yaml ~/.jstorm
-Install JStorm web ui
+**Install JStorm web ui**
 Note: web ui and nimbus can not the same node.
-mkdir ~/.jstorm cp -f $JSTORM_HOME/conf/storm.yaml ~/.jstorm
+`mkdir ~/.jstorm cp -f $JSTORM_HOME/conf/storm.yaml ~/.jstorm`
 Download tomcat 7.x (take apache-tomcat-7.0.37 as an example)
-tar -xzf apache-tomcat-7.0.37.tar.gz
-cd apache-tomcat-7.0.37
-cd webapps
-cp $JSTORM_HOME/jstorm-ui-0.9.0.war ./
-mv ROOT ROOT.old
-ln -s jstorm-ui-0.9.0 ROOT
-cd ../bin
-./startup.sh
-Start JStorm
-	Execute "nohup jstorm nimbus &" in the nimbus node, view $JSTORM_HOME/logs/nimbus.log to check if any errors.
-	Execute "nohup jstorm supervisor &" in the supervisor node view $JSTORM_HOME/logs/supervisor.log to check if any errors.
+`tar -xzf apache-tomcat-7.0.37.tar.gz`
+`cd apache-tomcat-7.0.37`
+`cd webapps`
+`cp $JSTORM_HOME/jstorm-ui-0.9.0.war ./`
+`mv ROOT ROOT.old`
+`ln -s jstorm-ui-0.9.0 ROOT`
+`cd ../bin`
+`./startup.sh`
+**Start JStorm**
+* Execute "nohup jstorm nimbus &" in the nimbus node, view $JSTORM_HOME/logs/nimbus.log to check if any errors.
+* Execute "nohup jstorm supervisor &" in the supervisor node view $JSTORM_HOME/logs/supervisor.log to check if any errors.
