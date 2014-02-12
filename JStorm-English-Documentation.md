@@ -93,6 +93,7 @@ Take jstorm-0.9.1.zip as an example
 `export PATH=$PATH:$JSTORM_HOME/bin`
 
 Configure $ JSTORM_HOME /conf/storm.yaml
+
 Configuration items:
 
 storm.zookeeper.servers: zookeeper address.
