@@ -50,15 +50,23 @@ pythonbrew switch 2.6.7
 ### **Install java**
 Note that,  if the current system is a 64-bit system, you need to download java for 64 bit, and if it is 32-bit system, then download java for 32 bit.
 ### **Install zeromq**
+
 `wget http://download.zeromq.org/zeromq-2.1.7.tar.gz`
+
 `tar zxf zeromq-2.1.7.tar.gz`
+
 `cd zeromq-2.1.7`
+
 `make`
+
 `sudo make install`
+
 `sudo ldconfig`
+
 If you do not have root privileges, or the current user does not have sudo privileges, execute "/configure -- Prefix=/home/xxxxx" replace "/configure", /home/xxxx is the installation target directory.
 
 ### **Install Jzmq**
+
 `git clone git://github.com/nathanmarz/jzmq.git`
 
 `cd jzmq`
@@ -75,6 +83,7 @@ If you do not have root privileges, or the current user does not have sudo privi
 
 ### **Install JStorm**
 Take jstorm-0.9.1.zip as an example
+
 `unzip jstorm-0.9.1.zip`
 
 `vi ~/.bashrc`
@@ -95,14 +104,18 @@ supervisor.disk.slot: providing data directory, when a machine has more than one
 topology.enable.classloader: false, classloader disabled by default, if the jar of application and JStorm depend on conflicts, for example, application use thrift9, but JStorm use thrift7, then you need to enable this configure item.
 nimbus.groupfile.path: if you need to make resource isolation, for example when you need isolate resource between some departments, such as data warehouse department, technology department, and the wireless department, then you need to enable the grouping feature, set the absolute path to a configuration file, which refer to group_file.ini.
 The operations where jar submitted node:
+
 `#mkdir ~/.jstorm`
 
 `#cp –f $JSTORM_HOME/conf/storm.yaml ~/.jstorm`
 
 ### **Install JStorm web ui**
 Note: web ui and nimbus can not the same node.
+
 `mkdir ~/.jstorm cp -f $JSTORM_HOME/conf/storm.yaml ~/.jstorm`
+
 Download tomcat 7.x (take apache-tomcat-7.0.37 as an example)
+
 `tar -xzf apache-tomcat-7.0.37.tar.gz`
 
 `cd apache-tomcat-7.0.37`
