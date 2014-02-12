@@ -94,15 +94,25 @@ Take jstorm-0.9.1.zip as an example
 
 Configure $ JSTORM_HOME /conf/storm.yaml
 Configuration items:
+
 storm.zookeeper.servers: zookeeper address.
+
 nimbus.host: nimbus address.
+
 storm.zookeeper.root: represents JStorm in the root directory of zookeeper, when multiple JStorm share a ZOOKEEPER, you need to set this option, the default is "/jstorm".
+
 storm.local.dir: JStorm temporary data storage directory, you need to ensure JStorm program has write authority.
+
 java.library.path: zeromq and java zeromq library installation directory, the default "/usr/local/lib:/opt/local/lib:/usr/lib".
+
 supervisor.slots.ports: supervisor provided a list of ports, be careful not to conflict with other ports, the default is 68xx, while storm is 67xx.
+
 supervisor.disk.slot: providing data directory, when a machine has more than one disk, the disk can provide read and write slot, easy to heavy IO operation application.
+
 topology.enable.classloader: false, classloader disabled by default, if the jar of application and JStorm depend on conflicts, for example, application use thrift9, but JStorm use thrift7, then you need to enable this configure item.
+
 nimbus.groupfile.path: if you need to make resource isolation, for example when you need isolate resource between some departments, such as data warehouse department, technology department, and the wireless department, then you need to enable the grouping feature, set the absolute path to a configuration file, which refer to group_file.ini.
+
 The operations where jar submitted node:
 
 `#mkdir ~/.jstorm`
