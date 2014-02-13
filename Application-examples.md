@@ -157,6 +157,7 @@ Configuration in Maven
 ```
 
 If you can not find jstorm-client and jstorm-client-extension package, you can download the source code of JStorm to compile, please refer to the [source code compiler](https://github.com/alibaba/jstorm/wiki/%E7%BC%96%E8%AF%91%E6%BA%90%E7%A0%81)
+
 When packing, you need packing all dependent to one package.
 ```
 <build>
