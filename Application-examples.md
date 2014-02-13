@@ -1,5 +1,7 @@
-This article helps readers to quickly implement a JStorm example
+This article helps readers to quickly implement a JStorm example.
+
 [Example source](https://github.com/longdafeng/storm-examples)
+
 The simplest JStorm example is divided into four steps:
 
 ## **Generate Topology**
