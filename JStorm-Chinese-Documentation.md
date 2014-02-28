@@ -31,10 +31,12 @@
 * [常见问题](https://github.com/alibaba/jstorm/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 * [性能优化](https://github.com/alibaba/jstorm/wiki/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96)
 
+# 工具
+* [检测机器连通性](检测机器连通性)
+
 # 版本管理
 * [测试文档](https://github.com/alibaba/jstorm/tree/master/docs)
 * [0.9.1 Change list](0.9.1_change_list)
 * [0.9.0 Change list](https://github.com/alibaba/jstorm/wiki/0.9.0-change-list)
 * [0.7.1 Change list](https://github.com/alibaba/jstorm/wiki/0.7.1-changelist)
 * [ToDo](https://github.com/alibaba/jstorm/wiki/Todo-list)
-
