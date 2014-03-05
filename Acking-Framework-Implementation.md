@@ -12,7 +12,7 @@ _Note_:<br>
 ***
 
 In the acker framework, for each tuple a spout has sent:
-* If the spout receives the ack response from the acker in the given time, we say this tuple is handled successfully
+* If the spout receives the response from the acker in the given time, we say this tuple is handled successfully
 * If the spout hasn’t received the response till timeout, and the fail logic will be triggered, we say this tuple is failed.
 * The fail response from the acker also means the fail of the tuple.
 
