@@ -8,5 +8,4 @@
 * [Performance Testing](https://github.com/alibaba/jstorm/wiki/Performance-Testing)
 
 # **Advanced stage**
-* [Acking Framework Implementation] (https://github.com/alibaba/jstorm/wiki/Acking-Framework-Implementation)
 TODO
