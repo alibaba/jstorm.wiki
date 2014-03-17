@@ -1,5 +1,5 @@
 # 流程设计
-1. 使用rpc ap 命令将整个JStorm-on-Apsara的包（保护JStorm的包）一起上传上去
+1. 使用rpc ap 命令将整个JStorm-on-Apsara的包（包括JStorm的包）一起上传上去
 1. 执行launch 命令， 启动nimbus 和 supervisor
 1. 执行download-conf 命令， 下载storm.yaml文件
 1. 执行jstorm命令, 提交topology/杀死topology/rebalance topology等
@@ -26,8 +26,7 @@
 ```
 -c --conf storm.yaml       jstorm的配置文件
 -a --appname appname     该cluster的名字
--s –snum  number        初始化supervisor的启动数量
--n –nnum  number        初始化nimbus的启动数量
+-s –-snum  number        初始化supervisor的启动数量
 -o --output  output_file   返回结果, 提交任务所有的返回详细情况写入output_file
 ```
 ### 返回值
@@ -41,7 +40,7 @@
 ## connect
 ### 参数
 ```
--a –appname      cluster 名字
+-a –-appname      cluster 名字
 ```
 
 ### 返回值
@@ -119,4 +118,22 @@
 ```
 0，	成功， 打印对应service-worker success
 1，	失败
+```
+
+## start-nimbus 
+### 参数
+无
+### 返回
+```
+0，  成功
+1，  失败
+```
+
+## restart-nimbus
+### 参数
+无
+### 返回
+```
+0， 成功
+1， 失败
 ```
