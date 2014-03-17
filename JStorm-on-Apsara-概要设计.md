@@ -91,7 +91,7 @@
 
 
 ### hello
-1. 返回sucess 响应
+1. 如果nimbus已经启动，返回sucess， 否则返回no-ready
 
 ### start-nimbus
 1. 检查是否含有storm.yaml文件，如果没有返回失败
@@ -103,3 +103,15 @@
 2. 检查是否已经启动nimbus， 如果已经启动，关闭nimbus，然后再启动nimbus
 2. 如果没有启动nimbus， 调用jni启动nimbus
 
+## JAS（JStorm-Apsara-Supervisor）
+1. 下载package中的jstorm.zip压缩包，并进行解压
+2. 下载storm.yaml文件，放入正确的位置
+3. 调用jni 启动supervisor
+
+### hello
+当启动supervisor后，返回给用户 success， 否则返回no-ready 
+
+### 同JStorm worker的心跳同步
+1. 通过文件
+2. 通过盘古或zookeeper
+3. 通过JAS 提供的rpc功能进行心跳同步
