@@ -30,4 +30,4 @@ Google Groups: [jstorm-user](https://groups.google.com/forum/#!forum/jstorm-user
 QQ:228374502
 
 # 招聘
-[欢迎您的加入]（招聘）
+[欢迎您的加入](招聘)
