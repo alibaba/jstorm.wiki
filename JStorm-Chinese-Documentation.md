@@ -40,3 +40,6 @@
 * [0.9.0 Change list](https://github.com/alibaba/jstorm/wiki/0.9.0-change-list)
 * [0.7.1 Change list](https://github.com/alibaba/jstorm/wiki/0.7.1-changelist)
 * [ToDo](https://github.com/alibaba/jstorm/wiki/Todo-list)
+
+# 招聘
+[欢迎您的加入](招聘)
