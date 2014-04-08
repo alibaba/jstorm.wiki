@@ -36,6 +36,7 @@
 
 # 版本管理
 * [测试文档](https://github.com/alibaba/jstorm/tree/master/docs)
+* [0.9.2 Change list](0.9.2_change_list)
 * [0.9.1 Change list](0.9.1_change_list)
 * [0.9.0 Change list](https://github.com/alibaba/jstorm/wiki/0.9.0-change-list)
 * [0.7.1 Change list](https://github.com/alibaba/jstorm/wiki/0.7.1-changelist)
