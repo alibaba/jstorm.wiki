@@ -1,4 +1,4 @@
-![jstorm](http://42.121.19.155/jstorm/jstorm2.jpg)
+![jstorm](http://42.121.19.155/jstorm/jstorm.jpg)
 
 JStorm is a distributed realtime computation system. It is very similar to Storm, but provide a lot of advanced features, at the same time, it is more stable than Storm. 
 
