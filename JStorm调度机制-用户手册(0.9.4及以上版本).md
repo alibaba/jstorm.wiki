@@ -48,9 +48,9 @@ supervisorC:  资源A:0
 
 -----
 ## 接口 
-所有的关于调度的用户接口包括在2个类中:
-    com.alibaba.jstorm.resource.WorkerAssignment(自定义worker)
-    com.alibaba.jstorm.resource.ResourceConfigExtension（一些关于调度的conf的封装）
+所有的关于调度的用户接口包括在2个类中:  
+com.alibaba.jstorm.resource.WorkerAssignment(自定义worker）  
+com.alibaba.jstorm.resource.ResourceConfigExtension（一些关于调度的conf的封装）
 ### 内存接口:
 ```
 ResourceConfigExtension.setMemSlotNumPerWorker(Map conf, int slotNum)
