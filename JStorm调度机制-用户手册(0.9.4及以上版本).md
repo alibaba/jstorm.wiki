@@ -108,11 +108,11 @@ worker.setPort(port); // set port
 worker.addComponent(compenentName, num); //add tasks
 worker.addResource(resourceName, num);// add resource
 ```
-自定义worker时,一个worker至少需要有一个task.其他参数均为选填.
-其中当指定了port而未指定hostname时是没有用的.
-默认资源cpu,mem均为1.
-在分配过程中若指定的hostName:port不可用则此worker会被默认调度器调度
-若自定义的worker数大于可用worker数,则自定义的workers会全部失效.
+自定义worker时,一个worker至少需要有一个task.其他参数均为选填.  
+其中当指定了port而未指定hostname时是没有用的.   
+默认资源cpu,mem均为1.   
+在分配过程中若指定的hostName:port不可用则此worker会被默认调度器调度   
+若自定义的worker数大于可用worker数,则自定义的workers会全部失效.   
 自定义worker后,剩下的没有被定义的tasks会依然按照默认的调度策略尽量平均地分配在其他worker上
 ## storm.yaml
 ```
