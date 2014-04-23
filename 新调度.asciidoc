@@ -1,13 +1,13 @@
 #JStorm调度机制-用户手册
 
 JStorm新调度机制基于:
-> * 默认基于原生storm的平均分配
-> * 调度维度为worker
-> * 集群内存,worker数量管理
-> * 自定义资源最优分配
-> * 支持用户自定义worker
-> * 支持use old assignment
-> * 支持cgroup进行cpu使用隔离
+* 默认基于原生storm的平均分配
+* 调度维度为worker
+* 集群内存,worker数量管理
+* 自定义资源最优分配
+* 支持用户自定义worker
+* 支持use old assignment
+* 支持cgroup进行cpu使用隔离
 
 -----
 ##调度步骤
