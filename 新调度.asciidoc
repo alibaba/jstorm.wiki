@@ -1,7 +1,5 @@
 #JStorm调度机制-用户手册
 
-------
-
 JStorm新调度机制基于:
 > * 默认基于原生storm的平均分配
 > * 调度维度为worker
@@ -25,8 +23,7 @@ JStorm新调度机制基于:
 7. 若还有多个supervisor符合条件则根据资源权重先后顺序筛选出每种资源拥有权重最多的supervisor
 8. 若还有多个supervisor符合条件则随机选择一个supervisor出来放置这个worker
 
------
-## 资源调度
+##资源调度
 下面对资源调度(调度步骤中的6)进行详细介绍：
 JStorm的资源调度策略是按照资源的优先级顺序对每一种资源进行贪心调度(局部最优),提高资源利用率.
 假设有三台supervisor，拥有资源情况为:
@@ -47,11 +44,11 @@ supervisorC:  资源A:0
 假设某topology的资源权重为A:2,B:1,在调度时会先考虑A的资源利用率最大,若此时符合A的资源利用率最大的分配方式唯一,则完成调度,若此时还有多种分配方式,则继续考虑这几种分配方式中B利用率最大的分配方式.多资源时以此类推.
 
 -----
-## 接口 
+##接口 
 所有的关于调度的用户接口包括在2个类中:
     com.alibaba.jstorm.resource.WorkerAssignment(自定义worker)
     com.alibaba.jstorm.resource.ResourceConfigExtension（一些关于调度的conf的封装）
-### 内存接口:
+###内存接口:
 ```
 ResourceConfigExtension.setMemSlotNumPerWorker(Map conf, int slotNum)
 ```
@@ -64,7 +61,7 @@ memory.slot.per.size: 1073741824
 ```
 mem slot与storm.yaml中的memory.slot.per.size决定了worker启动时的内存大小:
 堆大小 = slot * memory.slot.per.size 
-### CPU接口:
+###CPU接口:
 ```
 ResourceConfigExtension.setCpuSlotNumPerWorker(Map conf, int slotNum)
 ```
@@ -80,7 +77,7 @@ ResourceConfigExtension.setCpuSlotNumPerWorker(Map conf, int slotNum)
 supervisor.enable.cgroup: false
 ```
 当以上选项被打开时,每个worker启动后将被加入到一个独立的cgroup中,并且这个cgroup的[cpu.shares](https://access.redhat.com/site/documentation/zh-CN/Red_Hat_Enterprise_Linux/6/html/Resource_Management_Guide/sec-cpu.html)将被设置为 slot * 1024,这个参数将决定一个进程在与别的进程竞争cpu时获得cpu资源的比重.
-### 资源接口:
+###资源接口:
 ```
 ResourceConfigExtension.setTopologyResrouceWeight(Map conf, Map<String, Integer> weights)
 ```
@@ -97,7 +94,7 @@ ResourceConfigExtension.setUseOldAssignment(Map conf, boolean useOld)
 ResourceConfigExtension.setUserDefineAssignment(Map conf, List<WorkerAssignment> userDefines)
 ```
 提交用户自定义的workers
-### 自定义worker
+###自定义worker
 ```
 WorkerAssignment worker = new WorkerAssignment();
 worker.setCpu(slotNum); //set cpu slot
@@ -108,7 +105,7 @@ worker.setPort(port); // set port
 worker.addComponent(compenentName, num); //add tasks
 worker.addResource(resourceName, num);// add resource
 ```
-## storm.yaml
+##storm.yaml
 ```
 #this will set all resource types and their default weight to be used
 #by nimbus's schedule, you can define your own resource or system resource(cpu, mem) 
