@@ -109,7 +109,7 @@ worker.addComponent(compenentName, num); //add tasks
 worker.addResource(resourceName, num);// add resource
 ```
 自定义worker时,一个worker至少需要有一个task.其他参数均为选填,其中当指定了port而未指定hostname时是没有用的.
-默认资源cpu,mem均为1.在分配过程中若hostName,port不可用则此worker会被默认调度器调度
+默认资源cpu,mem均为1.在分配过程中若指定hostName,port不可用则此worker会被默认调度器调度
 ## storm.yaml
 ```
 #this will set all resource types and their default weight to be used
