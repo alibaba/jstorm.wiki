@@ -160,3 +160,7 @@ memory.slot.per.size: 1073741824
 supervisor.enable.cgroup: false
 ```
 是否启用cgroup进行cpu隔离,若开启你需要确定你安装了cgroup并且以root权限启动supervisor
+
+### 升级注意事项
+因为zk数据结构不兼容,升级时请将所有topology杀掉,重启.  
+并且第一次启动这些启动过的topology时请勿使用old assignment, 否则会导致无法正确解析旧版本的old assignment
