@@ -21,13 +21,13 @@ JStorm新调度机制基于:
     * 尽量平均地将task分配到worker上(默认分配方式)
 4. 检查集群内存是否充足
 5. 按照资源的权重先后顺序筛选出每种资源利用率最低的supervisor直到符合条件的supervisor只剩一个或者每种资源都被筛选过
-6. 若还有多个supervisors符合条件则筛选出运行worker数最少的supervisor
-7. 若还有多个supervisor符合条件则根据资源权重先后顺序筛选出每种资源拥有权重最多的supervisor
+6. 若还有多个supervisor符合条件则根据资源权重先后顺序筛选出每种资源拥有权重最多的supervisor
+7. 若还有多个supervisors符合条件则筛选出运行worker数最少的supervisor
 8. 若还有多个supervisor符合条件则随机选择一个supervisor出来放置这个worker
 
 -----
 ## 资源调度
-下面对资源调度(调度步骤中的6)进行详细介绍：
+下面对资源调度(调度步骤中的5)进行详细介绍：
 JStorm的资源调度策略是按照资源的优先级顺序对每一种资源进行贪心调度(局部最优),提高资源利用率.
 假设有三台supervisor，拥有资源情况为:  
 supervisorA:  资源A:1  
