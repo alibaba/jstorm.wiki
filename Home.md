@@ -9,6 +9,8 @@ English Document and tutorials can be found on the [English JStorm Documentation
 
 
 # Download
+ [JStrom 0.9.3.1](http://42.121.19.155/jstorm/jstorm-0.9.3.1.zip)
+
  [JStrom 0.9.3](http://42.121.19.155/jstorm/jstorm-0.9.3.zip)
 
  [JStrom 0.9.2](http://42.121.19.155/jstorm/jstorm-0.9.2.zip)
@@ -23,11 +25,12 @@ English Document and tutorials can be found on the [English JStorm Documentation
 
 # Contributor
 封仲淹([@longdafeng](https://github.com/longdafeng))<br/>
+陈昱([@cycyyy](https://github.com/cycyyy))<br/>
 李鑫([@tumen](https://github.com/tumen))<br/>
 母延年([@muyannian](https://github.com/muyannian))<br/>
 周鑫(@[@zhouxinxust](https://github.com/zhouxinxust))<br/>
 罗实（[@luoshi0801](https://github.com/luoshi0801)）<br/>
-陈昱([@cycyyy](https://github.com/cycyyy))<br/>
+
 
 # Getting help
 Google Groups: [jstorm-user](https://groups.google.com/forum/#!forum/jstorm-user)<br />
