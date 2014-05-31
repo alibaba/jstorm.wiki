@@ -1,9 +1,10 @@
 ### Current Stable Release
-[JStorm 0.9.3](http://42.121.19.155/jstorm/jstorm-0.9.3.zip)
+[JStorm 0.9.3.1](http://42.121.19.155/jstorm/jstorm-0.9.3.1.zip)
 
 
 
 ### Old Release
+[JStorm 0.9.3](http://42.121.19.155/jstorm/jstorm-0.9.3.zip)
 
 [JStorm 0.9.2](http://42.121.19.155/jstorm/jstorm-0.9.2.zip)
 
