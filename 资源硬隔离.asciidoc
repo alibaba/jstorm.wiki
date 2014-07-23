@@ -35,6 +35,14 @@ cgroups是control groups的缩写，是Linux内核提供的一种可以限制, �
 
   Note: cgconfig.conf只能在root模式下修改。
 
+或者直接执行命令
+```
+mkdir /cgroup/cpu
+mount  -t cgroup -o cpu none /cgroup/cpu
+mkdir /cgroup/cpu/jstorm
+chown admin:admin /cgroup/cpu/jstorm
+```
+
 
 2. 在jstorm配置文件中打开cgroup
 
