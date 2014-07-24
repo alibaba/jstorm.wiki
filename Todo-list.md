@@ -11,11 +11,7 @@
 
 ## Big features
 1. Add transaction programming mode
-2. Rewrite netty code
-2.1 use share boss/worker thread pool
-2.2 async send batch tuples
-2.3 single thread to do reconnect job
-2.4 receive batch tuples
+2. Rewrite netty code, 1. use share boss/worker thread pool;2 async send batch tuples;3 single thread to do reconnect job;4 receive batch tuples
 3. Add metrics and statics
 4. Merge Alimama storm branch into this version, submit jar with -conf, -D, -lib
 
@@ -27,7 +23,7 @@
 
 
 
-Bug fix:
+##Bug fix:
 1. Setting buffer size  when upload jar
 2. Add lock between ZK watch and timer thread when refresh connection
 3. Enable nimbus monitor thread only when topology is running in cluster mode
