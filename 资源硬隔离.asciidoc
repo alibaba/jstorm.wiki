@@ -29,7 +29,7 @@ cgroups是control groups的缩写，是Linux内核提供的一种可以限制, �
   }
 
 然后启动cgroup服务
-service cgconfig start
+service cgconfig restart
 
 
   这是一个cgconfig.conf配置文件例子。比如jstorm的启动用户为admin，admin在当前
