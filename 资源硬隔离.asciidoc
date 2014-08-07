@@ -1,11 +1,11 @@
 cgroups是control groups的缩写，是Linux内核提供的一种可以限制, 记录, 隔离进程组(process groups)所使用的物理资源(如：cpu,memory,IO 等等)的机制。
 
 在Jstorm中，我们使用cgroup进行cpu硬件资源的管理。使用前，需要做如下检查和配置。
-
-1. cgroup功能在当前系统的内核版本是否支持
+1. 检查/etc/passwd 文件中当前用户的uid和gid， 假设当前用户是admin， 则看/etc/passwd文件中admin的uid和gid是多少
+2. cgroup功能在当前系统的内核版本是否支持
 
   检查/etc/cgconfig.conf是否存在。如果存在，设置cpu子系统的挂载目录位置，
-  以及修改该配置文件中相应的uid/gid为启动jstorm用户的uid/gid。
+  以及修改该配置文件中相应的uid/gid为启动jstorm用户的uid/gid， 本例子中以500为例， 注意是根据第一步来进行设置的。
   
 
   mount {    
@@ -28,7 +28,7 @@ cgroups是control groups的缩写，是Linux内核提供的一种可以限制, �
        }
   }
 
-然后启动cgroup服务
+3. 然后启动cgroup服务
 service cgconfig restart
 
 
