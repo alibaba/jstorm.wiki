@@ -4,7 +4,7 @@ JStorm 从设计的角度，就是一个典型的调度系统。
 * Nimbus是作为调度器角色
 * Supervisor 作为worker的代理角色，负责杀死worker和运行worker
 * Worker是task的容器
-* Task是真正任务的执行提
+* Task是真正任务的执行者
 * ZK 是整个系统中的协调者
 
 具体参考下图：
