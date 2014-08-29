@@ -1,6 +1,8 @@
 ### Current Stable Release
 
-[JStorm 0.9.5](http://42.121.19.155/jstorm/jstorm-0.9.5.zip)
+[JStorm 0.9.5](http://42.121.19.155/jstorm/jstorm-0.9.5.zip) (底层网络层异步发送，性能更快)
+
+[JStorm 0.9.3.1](http://42.121.19.155/jstorm/jstorm-0.9.3.1.zip) （底层网络层同步发送， cpu利用率低）
 
 
 ### Old Release
