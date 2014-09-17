@@ -30,3 +30,4 @@ In Jstorm, we use cgroup to manage CPU resources. You need to check the followin
 ```
 service cgconfig restart
 ```
+Note: cgconfig.conf can only be changed in root mode.
