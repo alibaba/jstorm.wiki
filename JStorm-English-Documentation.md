@@ -10,7 +10,13 @@
 
 
 # **Advanced stage**
+* [JStorm Archtecture](https://github.com/alibaba/jstorm/wiki/JStorm-Archtecture)
 * [Stream split & merge](https://github.com/alibaba/jstorm/wiki/stream-split-merge)
-
+* [Transaction] (https://github.com/alibaba/jstorm/wiki/Transaction)
+* [Trident](https://github.com/alibaba/jstorm/wiki/Trident)
+* [Acker Framework](https://github.com/alibaba/jstorm/wiki/Acking-Framework-Implementation)
 * [Resource isolation](https://github.com/alibaba/jstorm/wiki/Resource-isolation)
+* [Resource grouping](https://github.com/alibaba/jstorm/wiki/Resource-grouping)
+* [Operation Experience](https://github.com/alibaba/jstorm/wiki/Operation-Experience)
+
 TODO
