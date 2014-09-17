@@ -31,3 +31,22 @@ In Jstorm, we use cgroup to manage CPU resources. You need to check the followin
 service cgconfig restart
 ```
 Note: cgconfig.conf can only be changed in root mode.
+
+### 或者直接执行命令
+这是一个cgconfig.conf配置文件例子。比如jstorm的启动用户为admin，admin在当前
+  系统的uid/gid为500（查看/etc/passwd 可以查看到uid和gid），那么相对应cpu子系统的jstorm目录uid/gid也需要设置为相同的值。
+  以便jstorm有相应权限可以在这个目录下为jstorm的每个需要进行资源隔离的进程创建对应
+  的目录和进行相关设置。
+
+```
+mkdir /cgroup/cpu
+mount  -t cgroup -o cpu none /cgroup/cpu
+mkdir /cgroup/cpu/jstorm
+chown admin:admin /cgroup/cpu/jstorm
+```
+
+
+##. 在jstorm配置文件中打开cgroup, 配置storm.yaml
+```
+   supervisor.enable.cgroup: true
+```
