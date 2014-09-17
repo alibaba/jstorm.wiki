@@ -33,10 +33,7 @@ service cgconfig restart
 Note: cgconfig.conf can only be changed in root mode.
 
 ### Or execute command directly
-这是一个cgconfig.conf配置文件例子。比如jstorm的启动用户为admin，admin在当前
-  系统的uid/gid为500（查看/etc/passwd 可以查看到uid和gid），那么相对应cpu子系统的jstorm目录uid/gid也需要设置为相同的值。
-  以便jstorm有相应权限可以在这个目录下为jstorm的每个需要进行资源隔离的进程创建对应
-  的目录和进行相关设置。
+This is a cgconfig.conf config file example. For example if jstorm's start up user is admin, and admin's uid/gid in current system is 500 (check /etc/passwd and you can see uid and gid), then relative CPU sub system's jstorm directory's uid/gid need to be set the same value. So that jstorm has relative privilege to create relative directory and do the relative settings in that directory for jstorm's process which need to isolate resources. 
 
 ```
 mkdir /cgroup/cpu
