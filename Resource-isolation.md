@@ -3,7 +3,7 @@ In Jstorm, we use cgroup to manage CPU resources. You need to check the followin
 *  Check current user's uid and gid in /etc/passwd file. For example if user is admin, then check admin's uid and gid in /etc/passwd file
 *  cgroups feature is supported or not by current system's kernel
 
-   Check /etc/cgconfig.conf exist or not. If not exists, please "yum install  libcgroup". If exists, set cpu               sub system's mount directory location, and  change uid/gid to jstorm user's uid/gid in that config file, let's    take 500 for  example, pay attention that it is according the first step.
+   Check /etc/cgconfig.conf exist or not. If not exists, please "yum install  libcgroup". If exists, set CPU               sub system's mount directory location, and  change uid/gid to jstorm user's uid/gid in that config file, let's    take 500 for  example, pay attention that it is according the first step.
   
 ```
   mount {    
