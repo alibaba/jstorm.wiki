@@ -2,7 +2,7 @@ Operation Experience
 
 1. Supervisor or nimbus start in daemon mode , Avoid terminal exit, sending a signal to jstorm, leading to unexpectedly quit jstorm.
 
-    $: nohup jstorm supervisor >/dev/null 2>&1 3>&1 &
+    $: nohup jstorm supervisor >/dev/null 2>&1 &
 
 2. It is recommended to use the admin user starts all programs, especially not use the root user
 
