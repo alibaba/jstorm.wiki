@@ -10,7 +10,7 @@
 
 
 # **Advanced stage**
-* [JStorm Archtecture](https://github.com/alibaba/jstorm/wiki/JStorm-Archtecture)
+* [JStorm Architecture](https://github.com/alibaba/jstorm/wiki/JStorm-Archtecture)
 * [Stream split & merge](https://github.com/alibaba/jstorm/wiki/stream-split-merge)
 * [Transaction] (https://github.com/alibaba/jstorm/wiki/Transaction)
 * [Trident](https://github.com/alibaba/jstorm/wiki/Trident)
