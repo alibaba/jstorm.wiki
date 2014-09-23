@@ -21,13 +21,13 @@
 * [Programming Experience](https://github.com/alibaba/jstorm/wiki/Programming-Experience)
 * [Programming difference from Storm](https://github.com/alibaba/jstorm/wiki/Programming-Difference-from-Storm)
 
-# ** API ** 
+# **API** 
 * [User Define Scheduler](https://github.com/alibaba/jstorm/wiki/User-Define-Scheduler)
 * [Grouping](https://github.com/alibaba/jstorm/wiki/Grouping)
 * [IBasicBolt vs IRichBolt](https://github.com/alibaba/jstorm/wiki/IBasicBolt-IRichBolt)
 
 
-# ** User Cases **
+# **User Cases**
 * [Live Alibaba 11.11 Room](https://github.com/alibaba/jstorm/wiki/live-Alibaba-11.11-room)
 * [Smart Customer Service](https://github.com/alibaba/jstorm/wiki/Smart-Customer-Service)
 * [EagleEye & TLog](https://github.com/alibaba/jstorm/wiki/EagleEye-TLog)
