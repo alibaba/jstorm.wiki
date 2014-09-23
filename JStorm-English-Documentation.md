@@ -40,7 +40,7 @@
 # **Tools**
 * [Connection-Check-Tool](https://github.com/alibaba/jstorm/wiki/Connection-Check-Tool)
 
-# ** Other **
+# **Other**
 * [Test Document](https://github.com/alibaba/jstorm/wiki/Test-Document)
 * [Change History](https://github.com/alibaba/jstorm/releases)
 * [Todo](https://github.com/alibaba/jstorm/Todo-list)
