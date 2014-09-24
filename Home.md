@@ -1,6 +1,6 @@
 ![jstorm](http://42.121.19.155/jstorm/jstorm-small.jpg)
 
-JStorm is a distributed realtime computation system. It is very similar to Storm, but provide a lot of advanced features, at the same time, it is more stable than Storm. 
+JStorm is a distributed and fault-tolerant realtime computation system. Inspired by Apache Storm, JStorm has been completedly rewritten in Java and provides many more enhanced features. JStorm has been widely used in many enterprise environments and proved robust and stable.
 
 # Documentation
 Chinese Documentation and tutorials can be found on the [中文文档](https://github.com/alibaba/jstorm/wiki/JStorm-Chinese-Documentation).
