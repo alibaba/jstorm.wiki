@@ -1,12 +1,12 @@
-## **JStorm is a distributed realtime computation engine.**
+## **JStorm is a distributed real-time computation engine.**
 
-JStorm is a distributed realtime computation system. It is very similar to Storm, but provide a lot of advanced features, at the same time, it is more stable than Storm.
+JStorm is a distributed and fault-tolerant realtime computation system. Inspired by Apache Storm, JStorm has been completed rewritten in Java and provides many more enhanced features. JStorm has been widely used in many enterprise environments and has been proved robust and stable.
 
-JStorm provides a distributed programming framework, similar to Hadoop MapReduce. The developers just need to implement the specified interfaces and submit the topology to JStorm. The topology will run by 7*24 hours, once a worker crash, the scheduler will assign a new worker to replace the failure worker immediately. On the contrary, Hadoop MapReduce is one time job, once finish computation, it is over.
+JStorm provides a distributed programming framework similar to Hadoop MapReduce. The developer only needs to compose his/her own pipe-lined computation logic by implementing the JStorm API (which is fully compatible with Apache Storm API) and submit the composed "Topology" to a working JStorm instance.
 
-At the same time, JStorm is a scheduler system from the system point of view. When submit one job, it will assign resource to meet the task, once one worker is down, assigning one new worker to replace it. From the data point of view, JStorm is a mechanism based on message processing pipeline, providing DAG(directed acyclic graph), one component receive data from previous component, handle it, then pass to the next component.
- 
- Real-time computing is the hottest field of big data. With the growing demanding of the data, real-time requirements are getting higher and higher, faster and faster. The traditional Hadoop MapReduce is hard to meet the demands, due to the data handled by MR is huge(normally one block is 1GB), it take much time to handle so big data, at the same time, it is one time job, it can't computing one stream from time to time. But JStorm provide one realtime solution, handle the stream from time to time..
+Similar to Hadoop MapReduce, JStorm computes on a DAG (directed acyclic graph). Different from Hadoop MapReduce, a JStorm topology runs 24 * 7, therefore more suitable for streaming data and real-time "in memory" computation. A Apache Hadoop MapReduce job submitted to the JobTracker only runs once.
+
+JStorm guarantees fault-tolerance. Whenever a worker process crashes, the scheduler embedded in the JStorm instance immediately spawns a new worker process to substitute the failed one. The "Acking" framework provided by JStorm guarantees that every single piece of data is processed at least once.
 
 ## **Advantages**
 There are many real-time computation engines before Storm and JStorm, but the Storm and JStorm become more and more popular since they appeared. The advantages are listed below:
