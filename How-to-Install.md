@@ -1,11 +1,10 @@
 ## **Installation Steps**
-* Download release package from Downloads
+* Download release package from [Downloads](https://github.com/alibaba/jstorm/wiki/Downloads)
 * Deploy Zookeeper cluster
 * Install Python 2.6
 * Install JDK
-* Install zeromq
-* Install Jzmq
-* Configuration $ JSTORM_HOME / conf / storm.yaml
+* Install JStorm
+* Install zeroMq & JZMQ (optional)
 * Deploy web ui
 * Start JStorm cluster
 
@@ -29,31 +28,6 @@ pythonbrew switch 2.6.7
 ### **Install java**
 Note that,  if the current OS is 64-bit, please install 64-bit jdk; and if OS is a 32-bit system, then download one jdk for 32 bit.
 
-### **Install zeromq**
-From JStorm 0.9.0, the default RPC framework is netty, so zeromq doesn't need to be installed , if  JStorm only use netty. 
-
-```
-wget http://download.zeromq.org/zeromq-2.1.7.tar.gz
-tar zxf zeromq-2.1.7.tar.gz
-cd zeromq-2.1.7
-./configure
-make
-sudo make install
-sudo ldconfig
-```
-
-If you do not have root privileges, or the current user does not have sudo privileges, please execute "./configure --prefix=/home/xxxxx" replace "./configure", /home/xxxx is the installation target directory.
-
-### **Install Jzmq**
-```
-git clone git://github.com/nathanmarz/jzmq.git
-cd jzmq
-./autogen.sh
-./configure
-make
-make install
-```
-If you do not have root privileges, or the current user does not have sudo privileges, execute "./configure --prefix=/home/xxxxx" replace "./configure", /home/xxxx is the installation target directory.
 
 ### **Install JStorm**
 Take jstorm-0.9.6.zip as an example
@@ -93,6 +67,33 @@ ln -s jstorm-ui-0.9.0 ROOT
 cd ../bin
 ./startup.sh
 ```
+
+### **Install zeromq**
+From JStorm 0.9.0, the default RPC framework is netty, so zeromq doesn't need to be installed , if  JStorm only use netty. 
+
+```
+wget http://download.zeromq.org/zeromq-2.1.7.tar.gz
+tar zxf zeromq-2.1.7.tar.gz
+cd zeromq-2.1.7
+./configure
+make
+sudo make install
+sudo ldconfig
+```
+
+If you do not have root privileges, or the current user does not have sudo privileges, please execute "./configure --prefix=/home/xxxxx" replace "./configure", /home/xxxx is the installation target directory.
+
+### **Install Jzmq**
+```
+git clone git://github.com/nathanmarz/jzmq.git
+cd jzmq
+./autogen.sh
+./configure
+make
+make install
+```
+If you do not have root privileges, or the current user does not have sudo privileges, execute "./configure --prefix=/home/xxxxx" replace "./configure", /home/xxxx is the installation target directory.
+
 
 ### **Start JStorm**
 * Execute "nohup jstorm nimbus &" in the nimbus node, view $JSTORM_HOME/logs/nimbus.log to check if any errors.
