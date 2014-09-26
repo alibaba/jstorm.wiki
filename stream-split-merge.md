@@ -148,4 +148,5 @@ if (input.getSourceComponent().equals(SequenceTopologyDef.CUSTOMER_BOLT_NAME) ) 
 } 
 ```
 
-Refer to [example code](https://github.com/longdafeng/storm-examples)
+
+> **Refer to [example code](https://github.com/longdafeng/storm-examples)**
