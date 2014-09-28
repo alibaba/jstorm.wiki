@@ -34,6 +34,7 @@ Take jstorm-0.9.6.zip as an example
 
 
 ```unzip jstorm-0.9.1.zip
+
 vi ~/.bashrc```
 
 ```
