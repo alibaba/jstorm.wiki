@@ -33,8 +33,8 @@ Note that,  if the current OS is 64-bit, please install 64-bit jdk; and if OS is
 Take jstorm-0.9.6.zip as an example
 
 
-`unzip jstorm-0.9.1.zip`
-`vi ~/.bashrc`
+```unzip jstorm-0.9.1.zip
+vi ~/.bashrc```
 
 ```
 export JSTORM_HOME=/XXXXX/XXXX
@@ -51,7 +51,7 @@ Execute following commands on the node where the jar packages will be submitted.
 `#cp –f $JSTORM_HOME/conf/storm.yaml ~/.jstorm`
 
 ### **Install JStorm web ui**
-Note: web ui and nimbus can not the same node.
+Note: Web UI can run the node different from the Nimbus node.
 
 Download tomcat 7.x (take apache-tomcat-7.0.37 as an example)
 
@@ -61,15 +61,15 @@ cp -f $JSTORM_HOME/conf/storm.yaml ~/.jstorm
 tar -xzf apache-tomcat-7.0.37.tar.gz
 cd apache-tomcat-7.0.37
 cd webapps
-cp $JSTORM_HOME/jstorm-ui-0.9.0.war ./
+cp $JSTORM_HOME/jstorm-ui-0.9.6.war ./
 mv ROOT ROOT.old
-ln -s jstorm-ui-0.9.0 ROOT
+ln -s jstorm-ui-0.6.0 ROOT
 cd ../bin
 ./startup.sh
 ```
 
 ### **Install zeromq**
-From JStorm 0.9.0, the default RPC framework is netty, so zeromq doesn't need to be installed , if  JStorm only use netty. 
+From JStorm 0.9.0, the default RPC framework is Netty, so zeromq doesn't need to be installed , if  JStorm only use netty. 
 
 ```
 wget http://download.zeromq.org/zeromq-2.1.7.tar.gz
