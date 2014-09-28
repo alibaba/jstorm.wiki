@@ -33,9 +33,10 @@ Note that,  if the current OS is 64-bit, please install 64-bit jdk; and if OS is
 Take jstorm-0.9.6.zip as an example
 
 
-```unzip jstorm-0.9.1.zip
-
-vi ~/.bashrc```
+```
+unzip jstorm-0.9.1.zip
+vi ~/.bashrc
+```
 
 ```
 export JSTORM_HOME=/XXXXX/XXXX
