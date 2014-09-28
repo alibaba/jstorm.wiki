@@ -1,5 +1,5 @@
 ## **Installation Steps**
-* Download release package from [Downloads](https://github.com/alibaba/jstorm/wiki/Downloads)
+* Download released package from [Downloads](https://github.com/alibaba/jstorm/wiki/Downloads)
 * Deploy Zookeeper cluster
 * Install Python 2.6
 * Install JDK
@@ -9,14 +9,14 @@
 * Start JStorm cluster
 
 ## **Deploy Zookeeper cluster**
-Zookeeper installation procedure is not described here
+Zookeeper installation procedure won't be listed here
 * Please refer [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/trunk/zookeeperStarted.html)
 * Please google "How to install Zookeeper"
 
 ## **Deploy JStorm cluster**
 
 ### **Install python 2.6**
-If the current system python version is 2.6 or higher, it's no need to install python.
+If the current system python version is 2.4 or higher, it's no need to install python.
 
 You can also use https://github.com/utahta/pythonbrew to install python
 ```
@@ -42,9 +42,9 @@ export PATH=$PATH:$JSTORM_HOME/bin
 ```
 
 `vi $JSTORM_HOME/conf/storm.yaml`
-Please refer to [JStorm Configuration](https://github.com/alibaba/jstorm/wiki/JStorm-Configuration)
+Please refer to [JStorm Configuration](https://github.com/alibaba/jstorm/wiki/JStorm-Configuration) for more details.
 
-Execute following commands on the node where the jar packages are submitted.
+Execute following commands on the node where the jar packages will be submitted.
 
 `#mkdir ~/.jstorm`
 
