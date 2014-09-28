@@ -7,9 +7,14 @@ Chinese Documentation and tutorials can be found on the [中文文档](https://g
 
 English Document and tutorials can be found on the [English JStorm Documentation](https://github.com/alibaba/jstorm/wiki/JStorm-English-Documentation)
 
+#PPT Introduction
+[JStorm Chinese introduction](http://42.121.19.155/jstorm/JStorm-introduce.pptx)
+[JStorm English introduction](http://42.121.19.155/jstorm/JStorm-introduce-en.pptx)
 
 # Download
-[Download](https://github.com/alibaba/jstorm/wiki/Downloads)
+ [Downloads](https://github.com/alibaba/jstorm/wiki/Downloads)
+
+
 
 # Contributor
 封仲淹([@longdafeng](https://github.com/longdafeng))<br/>
@@ -19,12 +24,12 @@ English Document and tutorials can be found on the [English JStorm Documentation
 李鑫([@tumen](https://github.com/tumen))<br/>
 母延年([@muyannian](https://github.com/muyannian))<br/>
 周鑫(@[@zhouxinxust](https://github.com/zhouxinxust))<br/>
-罗实([@luoshi0801](https://github.com/luoshi0801))<br/>
+罗实（[@luoshi0801](https://github.com/luoshi0801)）<br/>
 
 
 # Getting help
 Google Groups: [jstorm-user](https://groups.google.com/forum/#!forum/jstorm-user)<br />
-QQ:228374502
+QQ群:228374502
 
 # 招聘
 [欢迎您的加入](招聘)
