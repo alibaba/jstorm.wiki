@@ -26,8 +26,8 @@ worker.childopts: "-Xms1g -Xmx1g -Xmn378m -XX:SurvivorRatio=2 -XX:+UseConcMarkSw
 10. For some important applications can be grouped large clusters, modify "storm.zookeeper.root" and "nimbus.host" profile
 
 11. Recommend using 2.1.7 version Zeromq
-      A 64-bit Java will need to use the 64 zeromq
-      In a 64-bit OS using 32-bit Java, compile zeromq flag - m32 increase
+      * A 64-bit Java will need to use the 64 zeromq
+      * In a 64-bit OS using 32-bit Java, compile zeromq flag - m32 increase
 
 12. For applications using ZK more frequently, you need to the zk of JStorm and application isolation, will not mix use
 
@@ -40,6 +40,7 @@ worker.childopts: "-Xms1g -Xmx1g -Xmn378m -XX:SurvivorRatio=2 -XX:+UseConcMarkSw
 16. Zookeeper's maxClientCnxns=500
 
 17. Linux exists  the external connection port limit, TCP client initiates a connection outside reached about 28,000, began to throw a lot of exceptions, you need to modify the external connection port restrictions
-# echo "10000 65535" > /proc/sys/net/ipv4/ip_local_port_range
+
+ $:echo "10000 65535" > /proc/sys/net/ipv4/ip_local_port_range
 
 
