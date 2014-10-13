@@ -43,6 +43,15 @@ storm.messaging.netty.transfer.async.batch: true
  topology.alimonitor.metrics.post: false
 
 
+# when supervisor is shutdown, automatically shutdown worker
+# if run jstorm under other container such as hadoop-yarn, 
+# this must be set as true
+ worker.stop.without.supervisor: false
+
+#set how many tuple can spout send in one time.
+# For example, if this is setting 100, 
+# spout can't send the No. 101th tuple until spout receive one tuple's ack message
+ topology.max.spout.pending: null
 ```
 
 The default storm.yaml is as following:
