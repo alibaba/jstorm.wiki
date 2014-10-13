@@ -19,12 +19,13 @@ JStorm: jstorm-0.9.4.1
 
 # **Conclusion**
 1.  JStorm is faster than Storm
-2. The ratio of task_num/worker_number 
+2. The ratio of task_num/worker_number is critical, the performance isn't linearly growing as ratio growing. The ratio had better no bigger than 12 in JStorm, no bigger than 18 in Storm. Otherwise performance will drop down due to thread switch .
 3. The bigger message size, the higher throughput, when CPU and network-throughput is enough
-4. The simpler the topology, the higher throughput  
+4. The simpler the topology, the higher throughput. 
+5. Strongly suggest setting "topology.max.spout.pending", otherwise tuple is likely to occur failure.
 
 
-# **Performance of changing worker number**
+# **Performance test of changing worker number**
 ## Test ##
 Don't change executor/task parallelism, just set different worker number
 
@@ -33,7 +34,7 @@ Don't change executor/task parallelism, just set different worker number
 Spout number: 18
 Bolt number: 18
 Acker number: 18
-Message Size: 10byte
+Message Size: 10 bytes
 Max.spout.pending: 10000
 topology.performance.metrics: false
 topology.alimonitor.metrics.post: false
@@ -44,20 +45,21 @@ Topology Level: one kind of spout, one kind of bolt, shuffle grouping
 ## Test Result ##
 ![Throughput VS workers](http://42.121.19.155/jstorm/perf/throughput_workers.JPG)
 
-Remarks： The horizontal axis is different worker number, Y-coordinate is the emit speed of Spout every 10 seconds
+Throughput VS Workers Remarks： The horizontal axis is the number of worker number, Y-coordinate is the emit speed of Spout every 10 seconds
 
 ![Cpu Usage VS workers](http://42.121.19.155/jstorm/perf/cpu_usage_workers.JPG)
 
+Cpu Usage VS Workers
 
 ## Conclusion
 
-1. JStorm performance is higher than storm's
+1. JStorm performance is higher than storm's when task/worker number ratio is lower than 12.
 2. JStorm save more cpu usage
-3. When worker number is 12, both JStorm throughput and Storm throughput is best, if worker number is bigger, but the throughput reduce, so normally 
+3. When worker number is 12, both JStorm throughput and Storm throughput is best, if worker number is bigger than 12, but the throughput reduce, so normally 
 The root cause is as following:
 1. The ratio of task number/worker number is bigger, the more data will be past in one JVM, no network cost, don't need do serialize/deserialize worker.
 2. When the ratio of task number/worker number is too high, thread context switch will cost much CPU, so the throughput isn't simply increase when enlarge the ratio of task/worker.
-3. When server number is fixed, enlarge the worker's number, it will increase worker's common threads such total dispatch thread, total sending thread, netty client thread, these thread will cost more cpu, so increasing worker's number doesn't simply improve the performance.
+3. When server number is fixed, enlarge the worker's number, it will increase worker's common threads such as total dispatch thread, total sending thread, netty client thread, these thread will cost more cpu, so increasing worker's number doesn't simply improve the performance.
 
 
 # Test Message Size 
@@ -89,56 +91,33 @@ Topology Level: one kind of spout, one kind of bolt, shuffle grouping
 1. Increasing message size will improve both JStorm and Storm performance when CPU and network is enough
 2. Normally JStorm throughput is higher than Storm's
 
-# 
 
+# Test Topology with different bolt layer
 
+## Test ##
+Set different topology bolt layer, check the throughput changing.
 
-
-
-JStorm 0.9.0 Performance is very good, the maximum sending speed of a single worker is 110,000 QPS when using netty, when using zeromq, the maximum speed is 120,000 QPS.
-
-**Conclusion**
-
-* JStorm 0.9.0 10% faster than Storm 0.9.0 when using netty and JStorm netty plugin is stable, while the netty plugin of Storm is unstable.
-* In the case of using Zeromq, JStorm 0.9.0 30% faster than Storm 0.9.0.
-
-**Reason**
-
-* Zeromq reduce a memory copy.
-* Increase deserialization thread.
-* Rewrite sampling code, significantly reducing the sampling impact.
-* Ack code optimization.
-* Optimize the performance of the buffer map.
-* Java is more bottom than clojure.
-
-**Testing**
-
-**Testing Example**
-
-Testing example is [https://github.com/longdafeng/storm-examples%20https:/github.com/longdafeng/storm-examples](https://github.com/longdafeng/storm-examples%20https:/github.com/longdafeng/storm-examples)
-
-**Testing Environment**
-
-Five 16 cores, 98G physical machines
+## Setting ##
 ```
-uname -a :
-Linux dwcache1 2.6.32-220.23.1.tb735.el5.x86_64 #1 SMP Tue Aug 14 16:03:04 CST 2012 x86_64 x86_64 x86_64 GNU/Linux
+Spout number: 18
+Bolt number: 18
+Acker number: 18
+Worker number: 
+Max.spout.pending: 10000
+message-size=10 byte
+topology.performance.metrics: false
+topology.alimonitor.metrics.post: false
+disruptor.use.sleep: false
+Topology Level: one kind of spout, one kind of bolt, shuffle grouping
 ```
 
-**Testing Results**
+## Test Result
+ 
+![Throughput VS bolt level](http://42.121.19.155/jstorm/perf/throughput_bolt_level.JPG)
 
-JStorm with netty, Spout sending QPS is 110,000
 
-![jstorm.0.9.0.netty](http://42.121.19.155/jstorm/jstorm.0.9.0.netty.jpg)
+![Cpu Usage VS bolt level](http://42.121.19.155/jstorm/perf/cpu_usage_msg_size.JPG)
 
-Storm with netty, Spout sending QPS is 100,000 (screenshot is the QPS of upper application, not including the QPS of ack, Spout sending QPS exactly two times of the upper application QPS).
+## Conclusion
+1. Increasing bolt level will reduce the throughput normally, increase cpu usage.
 
-![storm.0.9.0.netty](http://42.121.19.155/jstorm/storm.0.9.0.netty.jpg)
-
-JStorm with zeromq, Spout sending QPS is 120,000
-
-![jstorm.0.9.0.zmq](http://42.121.19.155/jstorm/jstorm.0.9.0.zmq.jpg)
-
-Storm with zeromq, Spout sending QPS is 90,000 (screenshot is the QPS of the upper application, not including the QPS of ack, Spout sending QPS exactly two times of the upper application QPS).
-
-![storm.0.9.0.zmq](http://42.121.19.155/jstorm/storm.0.9.0.zmq.jpg)
