@@ -9,6 +9,8 @@ Therefore, it’s very easy to guarantee all the data will be handled without a 
 _Note_:<br>
     A failed tuple will not be resent automatically. It only triggers the “fail” logic of the spout, which needs to be implemented by the developer. By default, it will do nothing. You may need to implement the reload and send operation.
 
+JStorm provide [two interfaces](https://github.com/alibaba/jstorm/tree/master/jstorm-client-extension/src/main/java/com/alibaba/jstorm/client/spout) to easily get tuple's value in ack or fail. So it is easily to resent data in fail, update Kafka/Rocket-MQ offset in ack operation.
+
 ***
 
 In the acker framework, for each tuple a spout has sent:
@@ -31,5 +33,11 @@ Two way:
 * No msgId when emitting data in the spout
 * Set the number of acker as 0
 
+# Difference with Storm
+* Reduce one Map operation in acker to improve acker performance
+* Spout guarantee Tuple's message rootId is unique to avoid missing track one tuple
+* When the number of acker isn't 0, bolt should call Collector.ack(tuple) or Collector.fail(tuple) after execute one tuple. Because all metrics will be collected only when bolt execute Collector.ack or Collector.fail when acker isn't 0.
+
+
 # Implementation
-TDO:
+Please refer to [Storm Acker](http://storm.apache.org/documentation/Acking-framework-implementation.html)
