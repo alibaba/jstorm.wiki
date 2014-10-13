@@ -1,9 +1,20 @@
 # Summary:
-Following the Jstorm development of increasingly large scale,we can see some more design of the storm , operate under the small clusters,as the scale of industrial cluster more than  one hundred table,there will be such problems.
+Generally, most of JStorm desgin is from Storm, and JStorm directly import Storm's client such as API, transaction, trident. Normally the Storm application can run in JStorm Cluster without changing java code, but there are still minor difference between JStorm and Storm from the application side. 
+Why exist difference?
+1. With the increase of JStorm Cluster, we found there are lots of design which isn't suitable for large scale cluster.
+2. jstorm-client-extension provide lots of feature which are lack in Storm, such as classloader, user-define assignment, worker memory setting etc..
 
 ***
 
-The programming interface changes
-1.	When the Topology/Max/Spout/Pending setup is not 1(Include the topology/max/spout/pending setup is null), spout will be an additional internal thread starts a separate executive ack or fail operation, and then the thus next tuple in a separate thread，so allow at next tuple execution block movement,thus the storm of native, nexttuple/ack/fail are carried out in a thread, when the data volume is not big,the next tuple returns immediately, and ack, fail is also no data, leading to a large number of idle CPU, a waste of the CPU,and in the JStorm, next tuple way to block access to data,such as  from disruptor or BlockingQueue to get the data. When there is no data, block live directly, save a lot of CPU.
-But thus brings a problem, handle ack/fail next tuple, thread safety must be careful .
-Affiliated: When the topology.max.spout.pending setup is 1, revert to spout a thread,that is, next the tuple/ack/fail to run in a thread.
+The programming interface changes as following:
+1.	In Storm, nextTuple and ack/fail are running in the same thread, where block/sleep operation is not allowed in these function, otherwise tuple is likely to timeout. On the contrary, when there is no input data in nextTuple, the whole spout is running in vain, which wastes CPU resources greatly. In JStorm, the function nextTuple and ack/fail in spout are running in different thread, which recommends spout does block operation(e.g., take messages from queue) or sleep operation in nexTuple when no data to fetch. This design will save much CPU when there is no much input data for spout.
+
+```
+#Force spout use single thread
+spout.single.thread: false
+```
+But this setting is true, it will force spout use only one thread, nextTuple/ack/fail will run in one thread. At the same time, if "topology.max.spout.pending" is 1, it will force spout use only one thread too.
+
+2. When the number of acker isn't 0, bolt should call Collector.ack(tuple) or Collector.fail(tuple) after execute one tuple. Because all metrics will be collected only when bolt execute Collector.ack or Collector.fail when acker isn't 0 whatever the tuple emitted from spout contains messageId or not.
+
+3. Please refer to [jstorm-cleint-extension](https://github.com/alibaba/jstorm/blob/master/jstorm-client-extension/src/main/java/com/alibaba/jstorm/client/ConfigExtension.java) for new features.
