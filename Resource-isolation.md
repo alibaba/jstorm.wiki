@@ -44,7 +44,8 @@ chown admin:admin /cgroup/cpu/jstorm
 ```
 
 
-##. open cgroup in jstorm config file, config storm.yaml
+## Enable Cgroups in JStorm 
+open cgroup in jstorm config file storm.yaml
 ```
    supervisor.enable.cgroup: true
 ```
