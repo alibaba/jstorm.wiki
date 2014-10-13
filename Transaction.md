@@ -1,8 +1,6 @@
-The transaction in storm is mainly used under a circumstance of high precision, such as counting the amount or quantity, or synchronizing the database.
+The transaction in JStorm is mainly used under a circumstance of high precision, such as counting the amount or quantity, or synchronizing the database.
 
-The implementation of the transaction management in storm is not that friendly for users, even becoming more abstruse after wrapping within Trident.
+The implementation of the transaction management in storm is not that friendly for users, even becoming more abstruse after wrapping within Trident. Please refer to [Storm Transaction](http://storm.apache.org/documentation/Transactional-topologies.html) for Storm transaction details.
 
-In the next step of JStorm, we'll redesign the transaction model based on Meta 1 and Meta 3, so it would be more handy and elegant.
-
-You can find a source sample here: [jstorm-example](https://github.com/alibaba/jstorm/tree/master/example/sequence-split-merge/src/main/java/com/alipay/dw/jstorm/transcation)
+JStorm provide one new transaction framework, which core design theory is same as Storm's, but more friendly to user, please refer to [JStorm Transaction](https://github.com/alibaba/jstorm/tree/master/jstorm-utility/transaction_meta_spout) for details
 
