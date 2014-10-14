@@ -1,0 +1,1 @@
+This project help taobao/tmall give more accurate Ad. Once user visit one selling product, it will analysis the user's several character and the product's feature, give a list of recommend product, rank them and give the best several Ad to user.
