@@ -43,4 +43,4 @@
 * [Test Document](https://github.com/alibaba/jstorm/tree/master/docs)
 * [Change History](https://github.com/alibaba/jstorm/releases)
 * [Todo](https://github.com/alibaba/jstorm/Todo-list)
-* [Join us](https://github.com/alibaba/jstorm/Hiring)
+* [Join us](https://github.com/alibaba/jstorm/wiki/%E6%8B%9B%E8%81%98)
