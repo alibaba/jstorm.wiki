@@ -38,11 +38,9 @@
 * [FAQ](https://github.com/alibaba/jstorm/wiki/FAQ)
 * [Performance Tuning](https://github.com/alibaba/jstorm/wiki/Performance-Tuning)
 
-# **Tools**
-* [Connection-Check-Tool](https://github.com/alibaba/jstorm/wiki/Connection-Check-Tool)
 
 # **Other**
-* [Test Document](https://github.com/alibaba/jstorm/wiki/Test-Document)
+* [Test Document](https://github.com/alibaba/jstorm/tree/master/docs)
 * [Change History](https://github.com/alibaba/jstorm/releases)
 * [Todo](https://github.com/alibaba/jstorm/Todo-list)
 * [Join us](https://github.com/alibaba/jstorm/Hiring)
