@@ -1,3 +1,5 @@
+> **All code can be found in [example code](https://github.com/longdafeng/storm-examples)**
+
 Data stream often needs to be split and merged as the figure shown below. 
 
 
@@ -6,12 +8,12 @@ Data stream often needs to be split and merged as the figure shown below.
 
 # Split
 
-Generally, there are two types of split operation.
-- Send the same type of tuple to different bolts
-- Send different types of tuple to different bolts
+Generally, there are two kinds of split operation.
+- Send the same tuple to different kinds bolts
+- Different kind of bolt, different tuple
 
-## Send the same type of tuple to different bolts
-Like the one-to-one send-receive mode, there is only one sender(spout or bolt), but just while there are two or more different bolt receiver. For this scenario, no much effort is required. We just need to define one more next level bolt to receive tuple.
+## Send the same tuple to different bolts
+Like the one-to-one send-receive mode, there is only one sender(spout or bolt), but  two or more different bolt receiver. For this scenario, no much effort is required. We just need to define one more next level bolt to receive tuple.
 
 Following is the example code:
 
@@ -26,11 +28,11 @@ builder.setBolt(SequenceTopologyDef.TRADE_BOLT_NAME, new PairCount(), 1).shuffle
 builder.setBolt(SequenceTopologyDef.CUSTOMER_BOLT_NAME, new PairCount(), 1).shuffleGrouping(
         SequenceTopologyDef.SEQUENCE_SPOUT_NAME);
 ```
-## Send different types of tuple to different bolts
+## Different bolt, different tuple
 
-In jstorm, "stream" is used to define the data flow. 
+In JStorm, "stream" is used to define the data flow. 
 
-For example, there are one sender and two receivers(Receiver-A and Receiver-B). Receiver-A is defined to receive from Stream-A while Receiver-B is defined to receive from Stream-B. For this scenario, when sender is trying to send tuple through Stream-A, only Receiver-A will receive the tuples, vice versa.
+For example, there are one sender and two receivers(Receiver-A and Receiver-B). Receiver-A is defined to receive tuples from Stream-A while Receiver-B is defined to receive tuples from Stream-B. For this scenario, when sender is trying to send tuple through Stream-A, only Receiver-A will receive the tuples, vice versa.
 
 Following is the example code:
 
@@ -41,11 +43,11 @@ builder.setBolt(SequenceTopologyDef.SPLIT_BOLT_NAME, new SplitRecord(), 2).shuff
 
 builder.setBolt(SequenceTopologyDef.TRADE_BOLT_NAME, new PairCount(), 1).shuffleGrouping(
         SequenceTopologyDef.SPLIT_BOLT_NAME,  // --- Sender Name
-        SequenceTopologyDef.TRADE_STREAM_ID); // --- The stream which bolt receives tuples from
+        SequenceTopologyDef.TRADE_STREAM_ID); // --- The stream which bolt receives tuples from sender
                 
 builder.setBolt(SequenceTopologyDef.CUSTOMER_BOLT_NAME, new PairCount(), 1).shuffleGrouping(
         SequenceTopologyDef.SPLIT_BOLT_NAME,     // --- Sender Name
-        SequenceTopologyDef.CUSTOMER_STREAM_ID); // --- The stream which bolt receives tuples from
+        SequenceTopologyDef.CUSTOMER_STREAM_ID); // --- The stream which bolt receives tuples from sender
 ```
 **Send tuples:**
 ```
@@ -149,4 +151,3 @@ if (input.getSourceComponent().equals(SequenceTopologyDef.CUSTOMER_BOLT_NAME) ) 
 ```
 
 
-> **Refer to [example code](https://github.com/longdafeng/storm-examples)**
