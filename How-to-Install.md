@@ -34,7 +34,7 @@ Take jstorm-0.9.6.zip as an example
 
 
 ```
-unzip jstorm-0.9.1.zip
+unzip jstorm-0.9.6.1.zip
 vi ~/.bashrc
 ```
 
@@ -63,15 +63,15 @@ cp -f $JSTORM_HOME/conf/storm.yaml ~/.jstorm
 tar -xzf apache-tomcat-7.0.37.tar.gz
 cd apache-tomcat-7.0.37
 cd webapps
-cp $JSTORM_HOME/jstorm-ui-0.9.6.war ./
+cp $JSTORM_HOME/jstorm-ui-0.9.6.1.war ./
 mv ROOT ROOT.old
-ln -s jstorm-ui-0.6.0 ROOT
+ln -s jstorm-ui-0.6.1 ROOT
 cd ../bin
 ./startup.sh
 ```
 
 ### **Install zeromq**
-From JStorm 0.9.0, the default RPC framework is Netty, so zeromq doesn't need to be installed , if  JStorm only use netty. 
+From JStorm 0.9.0, the default RPC framework is Netty, if JStorm only use netty, zeromq doesn't need to be installed. 
 
 ```
 wget http://download.zeromq.org/zeromq-2.1.7.tar.gz
@@ -99,5 +99,5 @@ If you do not have root privileges, or the current user does not have sudo privi
 
 ### **Start JStorm**
 * Execute "nohup jstorm nimbus &" in the nimbus node, view $JSTORM_HOME/logs/nimbus.log to check if any errors.
-* Execute "nohup jstorm supervisor &" in the supervisor node view $JSTORM_HOME/logs/supervisor.log to check if any errors.
+* Execute "nohup jstorm supervisor >/dev/null 2>&1 &" in the supervisor node view $JSTORM_HOME/logs/supervisor.log to check if any errors.
 * There is another script to start nimbus and supervisor, please refer to $JSTORM_HOME/bin/start.sh
