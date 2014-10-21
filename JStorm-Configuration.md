@@ -54,6 +54,8 @@ storm.messaging.netty.transfer.async.batch: true
  topology.max.spout.pending: null
 ```
 
+***
+
 The default storm.yaml is as following:
 ```
 ########### These MUST be filled in for a storm configuration
