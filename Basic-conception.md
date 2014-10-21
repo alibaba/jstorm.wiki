@@ -1,5 +1,4 @@
 
-
 ## **Stream**
 
 JStorm contain the abstraction of stream, which is an ongoing continuous unbounded tuple sequence. Note that the abstract event in stream is tuple when modeling event stream in JStrom, followed when we explain JStorm we will explain how to use it.
@@ -36,8 +35,7 @@ Worker and Task is the execution units in JStorm, a worker represents a process,
 
 ## **Resource Slot**
 
-In JStorm, the resource types are divided into four dimensions, CPU, Memory, Disk, and Port, no longer confined to port like Storm. That is, how many CPU Slot, how many Memory Slot, the number of Disk Slot, how many Port Slot a supervisor can provide.
-* A worker consumes a Port Slot, by default a task consumes a CPU Slot and a Memory Slot.
-* When the task is a computational task, you can apply more CPU Slot.
-* When the task needs more memory, you can apply more Memory Slot.
-* When the task needs more disk access, you can apply for the Disk Slot, and then the Disk Slot is exclusively to the task.
+In JStorm, the resource types are divided into three dimensions, CPU, Memory, and Port, no longer confined to port like Storm. That is, how many CPU Slot, how many Memory Slot, how many Port Slot a supervisor can provide, please refer to [User-Define-Scheduler](https://github.com/alibaba/jstorm/wiki/User-Define-Scheduler) for details.
+* A worker consumes a Port Slot.
+* Topology can set how many CPU slot will one worker cost, if there are some tasks cost cpu much, please set this.
+* Topology can set how many Memory will one worker task, default size is 2GB, if it isn't enough, please enlarge it.
