@@ -56,7 +56,7 @@ storm.messaging.netty.transfer.async.batch: true
 
 ***
 
-The default storm.yaml is as following:
+# The default storm.yaml
 ```
 ########### These MUST be filled in for a storm configuration
  storm.zookeeper.servers:
