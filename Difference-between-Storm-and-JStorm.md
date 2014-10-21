@@ -2,7 +2,7 @@
 
 JStorm vs Storm please click here([JStorm Introduction](http://42.121.19.155/jstorm/JStorm-introduce-en.pptx))
 
-JStorm is more stable, more powerful, faster than Storm, and the program can run on JStorm unchanged if it can be run on the storm. It is a superset of Storm
+JStorm is more stable, more powerful, faster than Storm, and the old program running on Storm can run on JStorm without change one line of source code. It is a superset of Storm.
 
 [Flume](http://flume.apache.org/) is a mature system that focuses on data pipe, it can transfer data from one data source to another data source, and the system provides a large number of ready-made pipe plugin. Certainly you can also do some calculations and analysis, but the development of plugin is not convenient and fast as JStrom.
 
