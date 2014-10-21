@@ -2,6 +2,9 @@ This page helps readers to quickly implement a JStorm example.
 
 [Example source](https://github.com/alibaba/jstorm/tree/master/example/sequence-split-merge)
 
+***
+
+# Step by step
 The simplest JStorm example is divided into four steps:
 
 ## **Generate Topology**
@@ -92,16 +95,16 @@ IRichSpout is the easiest Spout Interface
 ```
 
 Note:
-* Spout object must implement Serializable interface, requiring all the fields within the spout must be serializable.
-* Spout can have a constructor function, but the constructor will be executed only once when the bolt object is being created and the topology is being submitted; Therefore, initialization can be done here before task is assigned to specific worker, once completed, the contents of the initialization will bring to each task (because when you submit task, spout object will be serialized to a file, then the file will be deliver to supervisors, at last spout object will be deserialized from file when worker start).
-* open action is the initialization action after the worker containing the task has been started.
-* close action is the close action after the task shutdown.
-* activate action will be triggered after the task is activated.
-* deactivate action will be triggered after the task is deactivated.
-* nextTuple is the core implements of a spout, nexTuple is the logic which you need completed, collector emit the message out when taking a message.
-* ack action will be triggered after the task receives a ack message, please refer to [Acking Framework](https://github.com/alibaba/jstorm/wiki/Acking-Framework-Implementation) for details.
-* fail action will be triggered after the task receives a fail message, please refer to [Acking Framework](https://github.com/alibaba/jstorm/wiki/Acking-Framework-Implementation) for details.
-* declareOutputFields defines the meaning of each field of tuple emitted out by spout.
+* Spout object must implement Serializable interface, requiring all the fields within the spout must be serializable, if there are some fileds which are not Serialable, please add "transient" attribute.
+* Spout can have a constructor function, but the constructor will be executed only once when the topology is being submitted; At this time the spout object has been created; Therefore, some initialization can be done here before task is assigned to a worker, once constructor has completed, the contents of the initialization will be brought to each task (because when you submit a topology, spout object will be serialized into a file, then the file will be delivered to supervisors, at last spout object will be deserialized from the file when worker starts).
+* open action will be called when the worker containing the task has been started.
+* close action will be called when the task begin to shutdown.
+* activate action will be triggered after the topology is activated.
+* deactivate action will be triggered after the topology is deactivated.
+* nextTuple is the core function of a spout, all data had better be emitted in this function.
+* ack action will be triggered after the message has been done in the whole topology, please refer to [Acking Framework](https://github.com/alibaba/jstorm/wiki/Acking-Framework-Implementation) for details.
+* fail action will be triggered after the message fail to be done or timeout, please refer to [Acking Framework](https://github.com/alibaba/jstorm/wiki/Acking-Framework-Implementation) for details.
+* declareOutputFields defines the meaning of each field of tuple emitted by spout.
 * getComponentConfiguration is the interface of component configuration for spout, spout can own himself configuration with the interface.
 
 ## **Bolt**
@@ -132,19 +135,19 @@ IRichBolt {
 }
 ```
 Note:
-* Bolt object must implement Serializable interface, requiring all the fields within the bolt must be serializable.
-* Bolt can have a constructor function, but the constructor will be executed only once  when the bolt object is being created and the topology is being submitted; Therefore, initialization can be done here before task is assigned to specific worker, once completed, the contents of the initialization will bring to each task (because when you submit task, bolt object will be serialized to a file, then the file will be deliver to supervisors, at last spout object will be deserialized from file when worker start).
-* prepare action is the initialization action after the worker containing the task has been started.
-* cleanup action is the close action after the task shutdown.
-* execute is the core implements of a blot, execute is the logic which you need completed, collector may emit the message out when taking a message. In the executor, when bolt process a message, you need to perform collector.ack, when bolt is unable to process a message or have an error, you need to perform collector.fail, please refer to [Acking Framework](https://github.com/alibaba/jstorm/wiki/Acking-Framework-Implementation) for details.
-* declareOutputFields defines the meaning of each field which emitted out by bolt.
-* getComponentConfiguration is the interface of component configuration for spout, spout can own himself configuration with the interface.
+* Bolt object must implement Serializable interface, requiring all the fields within the bolt must be serializable, if there are some fileds which are not Serialable, please add "transient" attribute.
+* Bolt can have a constructor function, but the constructor will be called only once when the topology is being submitted; At this time the bolt object has been created; Therefore, some initialization can be done here before task is assigned to a worker, once constructor has finished, the contents of the initialization will be brought to each task (because when you submit a topology, bolt object will be serialized into a file, then the file will be delivered to supervisors, at last bolt object will be deserialized from the file when worker starts).
+* prepare action does the initialization action when the worker containing the task has been started.
+* cleanup action will be called when the task begins to shutdown.
+* execute is the core function of a blot. In the function, when bolt process a message and emit a message if needed, bolt need to call collector.ack, when bolt is unable to process a message or have an error, you need to call collector.fail, please refer to [Acking Framework](https://github.com/alibaba/jstorm/wiki/Acking-Framework-Implementation) for details.
+* declareOutputFields defines the meaning of each field which emitted by bolt.
+* getComponentConfiguration is the interface of component configuration for bolt, bolt can own himself configuration with the interface.
 
 ## **Compile**
 
-Configuration in Maven
+Configuration in Maven pom.xml
 ```
-         <dependency>
+	<dependency>
 	    <groupId>com.alibaba.jstorm</groupId>
 	    <artifactId>jstorm-client</artifactId>
 	    <version>0.9.6.0</version>
@@ -160,9 +163,9 @@ Configuration in Maven
 
 If you can not find jstorm-client and jstorm-client-extension package, you can download the source code of JStorm to compile, please refer to the [Build-JStorm](https://github.com/alibaba/jstorm/wiki/Build-JStorm)
 
-When packing, you need packing all dependent jars to one package.
+When compile, you need package all dependent jars to one package.
 ```
-<build>
+    <build>
         <plugins>
 
             <plugin>
