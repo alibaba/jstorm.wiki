@@ -18,7 +18,7 @@ In the acker framework, for each tuple a spout has sent:
 * If the spout hasn’t received the response till timeout, and the fail logic will be triggered, we say this tuple is failed.
 * The fail response from the acker also means the fail of the tuple.
 
-Additionally, ack framework can also be used to limit the stream velocity. Sometimes, the spout can send tuples really fast, but the handling speed of the bolt is slow. To slow down the spout, we could control the number of max pending(no ack or fail response in time) tuples to make the spout not to execute nextTuple, when the actual number exceeds this configuration.
+Additionally, ack framework can also be used to do flow control. Sometimes, the spout sending tuples' speed is faster than the bolt handling speed. To slow down the spout, we could control the number of max pending(no ack or fail response in time) tuples to make the spout not to execute nextTuple, when the actual number exceeds this configuration.
 Set the max pending tuples of spout: `conf.put(Config.TOPOLOGY_MAX_SPOUT_PENDING, pending)`;
 
 # How to use the ack framework
@@ -34,7 +34,7 @@ Two way:
 * Set the number of acker as 0
 
 # Difference with Storm
-* Reduce one Map operation in acker to improve acker performance
+* Only do one Map insert operation in acker to improve acker performance
 * Spout guarantee Tuple's message rootId is unique to avoid missing track one tuple
 * When the number of acker isn't 0, bolt should call Collector.ack(tuple) or Collector.fail(tuple) after execute one tuple. Because all metrics will be collected only when bolt execute Collector.ack or Collector.fail when acker isn't 0.
 
