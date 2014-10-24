@@ -5,18 +5,17 @@
 * Install JDK
 * Install JStorm
 * Install zeroMq & JZMQ (optional)
-* Deploy web ui
+* Deploy web UI
 * Start JStorm cluster
 
 ## **Deploy Zookeeper cluster**
-Zookeeper installation procedure won't be listed here
 * Please refer [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/trunk/zookeeperStarted.html)
 * Please google "How to install Zookeeper"
 
 ## **Deploy JStorm cluster**
 
 ### **Install python 2.6**
-If the current system python version is 2.4 or higher, it's no need to install python.
+If the python version in current system is 2.4 or higher, please skip this section.
 
 You can also use https://github.com/utahta/pythonbrew to install python
 ```
@@ -46,14 +45,14 @@ export PATH=$PATH:$JSTORM_HOME/bin
 `vi $JSTORM_HOME/conf/storm.yaml`
 Please refer to [JStorm Configuration](https://github.com/alibaba/jstorm/wiki/JStorm-Configuration) for more details.
 
-Execute following commands on the node where the jar packages will be submitted.
+Run following commands on the node where the jar packages will be submitted.
 
 `#mkdir ~/.jstorm`
 
 `#cp –f $JSTORM_HOME/conf/storm.yaml ~/.jstorm`
 
-### **Install JStorm web ui**
-Note: Web UI can run the node different from the Nimbus node.
+### **Install JStorm Web UI**
+Note: Web UI can run on the node different from the Nimbus node.
 
 Download tomcat 7.x (take apache-tomcat-7.0.37 as an example)
 
@@ -94,10 +93,10 @@ cd jzmq
 make
 make install
 ```
-If you do not have root privileges, or the current user does not have sudo privileges, execute "./configure --prefix=/home/xxxxx" replace "./configure", /home/xxxx is the installation target directory.
+If you do not have root privileges, or the current user does not have sudo privileges, execute "./configure --prefix=/home/xxxxx" to replace "./configure", /home/xxxx is the installation target directory.
 
 
 ### **Start JStorm**
-* Execute "nohup jstorm nimbus &" in the nimbus node, view $JSTORM_HOME/logs/nimbus.log to check if any errors.
-* Execute "nohup jstorm supervisor >/dev/null 2>&1 &" in the supervisor node view $JSTORM_HOME/logs/supervisor.log to check if any errors.
+* Run "nohup jstorm nimbus &" in the nimbus node, view $JSTORM_HOME/logs/nimbus.log to check if any errors.
+* Run "nohup jstorm supervisor >/dev/null 2>&1 &" in the supervisor node, and keep an eye on  $JSTORM_HOME/logs/supervisor.log to check if any errors.
 * There is another script to start nimbus and supervisor, please refer to $JSTORM_HOME/bin/start.sh
