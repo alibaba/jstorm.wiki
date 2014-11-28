@@ -3,6 +3,7 @@
 * [如何安装](https://github.com/alibaba/jstorm/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)
 * [升级](upgrade_chinese)
 * [下载](https://github.com/alibaba/jstorm/wiki/Downloads)
+* [JStorm 配置](https://github.com/alibaba/jstorm/wiki/JStorm-Configuration)
 * [基本概念](https://github.com/alibaba/jstorm/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
 * [应用例子](https://github.com/alibaba/jstorm/wiki/%E5%BA%94%E7%94%A8%E4%BE%8B%E5%AD%90)
 * [和storm的区别](https://github.com/alibaba/jstorm/wiki/JStorm-vs-Storm-vs-flume-vs-S4-%E9%80%89%E5%9E%8B)
