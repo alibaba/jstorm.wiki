@@ -2,8 +2,6 @@
 
 [JStorm 0.9.6.2](http://42.121.19.155/jstorm/jstorm-0.9.6.2.zip)
 
-[JStorm 0.9.6.2-ui-patch](http://42.121.19.155/jstorm/jstorm-0.9.6.2-ui-patch.zip)
-
 ### Old Release
 [JStorm 0.9.6.1](http://42.121.19.155/jstorm/jstorm-0.9.6.1.zip)
 
