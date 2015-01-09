@@ -1,6 +1,7 @@
 # 快速入门
 * [概叙 & 应用场景](https://github.com/alibaba/jstorm/wiki/%E6%A6%82%E5%8F%99-&-%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF)
 * [如何安装](https://github.com/alibaba/jstorm/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)
+* [单Web-UI-管理多集群](https://github.com/alibaba/jstorm/wiki/%E5%8D%95Web-UI-%E7%AE%A1%E7%90%86%E5%A4%9A%E9%9B%86%E7%BE%A4)
 * [升级](upgrade_chinese)
 * [下载](https://github.com/alibaba/jstorm/wiki/Downloads)
 * [JStorm 配置](https://github.com/alibaba/jstorm/wiki/JStorm-Configuration)
