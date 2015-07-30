@@ -8,7 +8,7 @@
   * 本worker优先，如果本worker内有目标component的task，则随机从本worker内部的目标component的task中进行选择，否则就和普通的shuffleGrouping一样
 * localFirstGrouping 
   * 本worker优先级最高，如果本worker内有目标component的task，则随机从本worker内部的目标component的task中进行选择，
-  * 本节点优先级其次， 当本worker不能满足条件时，会尝试从本supervisor下其他worker有目标component的task，则随机从中选择一个task进行发送
+  * 本节点优先级其次， 当本worker不能满足条件时，如果本supervisor下其他worker有目标component的task，则随机从中选择一个task进行发送
   * 当上叙2种情况都不能满足时， 则从其他supervisor节点的目标task中随机选择一个task进行发送。 
 * noneGrouping  
   * 随机发送tuple到目标component上，但无法保证平均
