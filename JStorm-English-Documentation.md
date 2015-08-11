@@ -8,6 +8,7 @@
 * [Difference between Storm and JStorm](https://github.com/alibaba/jstorm/wiki/Difference-between-Storm-and-JStorm)
 * [Performance Testing](https://github.com/alibaba/jstorm/wiki/Performance-Testing)
 * [JStorm configuration](https://github.com/alibaba/jstorm/wiki/JStorm-Configuration)
+* [JStorm New Features](JStorm-New-Features)
 
 
 # **Advanced stage**
