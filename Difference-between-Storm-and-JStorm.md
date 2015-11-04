@@ -4,6 +4,16 @@ JStorm vs Storm please click here([JStorm Introduction](http://42.121.19.155/jst
 
 JStorm is more stable, more powerful, faster than Storm, and the old program running on Storm can run on JStorm without change one line of source code. It is a superset of Storm.
 
+
+***
+
+
+[Difference between JStorm and Storm](difference_jstorm_vs_storm)
+
+
+***
+
+
 [Flume](http://flume.apache.org/) is a mature system that focuses on data pipe, it can transfer data from one data source to another data source, and the system provides a large number of ready-made pipe plugin. Certainly you can also do some calculations and analysis, but the development of plugin is not convenient and fast as JStrom.
 
 [S4](http://incubator.apache.org/s4/) is a semi-finished products, system robustness is OK, but poor data accuracy, can not guarantee the data fault-tolerant, this feature makes the S4 greatly restricted, is also the reason why few projects are using S4 since it is opened source.
