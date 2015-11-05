@@ -8,3 +8,4 @@ A lot of them are design from different side.
 * [worker/task](worker_task_difference_jstorm_vs_storm)
 * [drpc](drpc_difference_jstorm_vs_storm)
 * [web ui](ui_difference_jstorm_vs_storm)
+* [client](ui_difference_jstorm_vs_storm)
