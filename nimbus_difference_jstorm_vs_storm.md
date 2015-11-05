@@ -1,23 +1,15 @@
 Nimbus Difference
-
+* Nimbus HA
+	*	 JStorm: stable, running more than 2 years
+	*	 Storm: hasn't been released, no online test.
+	*	 Suggestion: using JStorm's HA solution
 * Security Feature
 	*	 JStorm doesn't have Security Check, It depends on the high level Web-UI-Porter to control security
 	*	 Storm contain Security Module, 
 		*	 credential,  nimbus need credential plugin, topology need set credential setting
 		*	 SUPERVISOR-RUN-WORKER-AS-USER, 
 		*	 ZK Authentical
-		*	 read storm-cluster-auth.yaml
-		*	 create handle authorization-handler/impersonation-authorization-handler, nimbus.authorizer/nimbus.impersonation.authorizer, backtype.storm.security.auth.IAuthorizer
-		*	 create credit plugin AuthUtils.GetCredentialRenewers/AuthUtils.getNimbusAutoCredPlugins
-		*	 call AuthUtils.GetPrincipalToLocalPlugin  when start Nimbus
-		*	 every NIMBUS-CREDENTIAL-RENEW-FREQ-SECS seconds, call renew-credentials to renew topology's credential
-		*	 In every thrift function (Nimbus$Iface), it will do check-authorization
-		*	 When submit topology
-			*	 ReqContext.context.principal toString principal,  AuthUtils.GetPrincipalToLocalPlugin.toLocal principal --> submitter-user
-			*	 Generate topo-acl by principal/submitter-user/TOPOLOGY-USERS
-			*	 Store some security setting to topology-normalized conf
-			*	 When topology enable credential, call nimbusData.nimbus-autocred-plugins..populateCredentials 
-		*	thrift interface uploadNewCredentials
+	*	 Suggestion: using Storm's security solution
 
 * Scheduler
 	*	 JStorm hard code using scheduler com.alibaba.jstorm.schedule.default_assign.DefaultTopologyScheduler, using the interface com.alibaba.jstorm.schedule.IToplogyScheduler
@@ -86,10 +78,6 @@ Nimbus Difference
 	*	 JStorm do topology cleanup after finish one scheduler task.
 	*	 Suggestion: follow JStorm method, because this can reduce lock time
 
-* ZK interface
-	*	 Storm create mk-storm-cluster-state instance with ACL setting, 
-	*	 JStorm don't use ACL setting
-	*	 Suggest: add ACL setting 
 
 * SubmitTopology
 	*	 Storm:
