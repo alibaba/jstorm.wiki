@@ -4,7 +4,7 @@
 
 [taobao-jstorm-2.1.0-224804.noarch.rpm](http://42.121.19.155/jstorm/taobao-jstorm-2.1.0-224804.noarch.rpm)
 
-JStorm  will be installed in '/home/admin/jstorm' through rpm package, please make sure user 'admin' has been added to OS. 
+**JStorm  will be installed in '/home/admin/jstorm' through rpm package, please start JStorm under user 'admin'**. 
 
 ### Old Release
 [JStorm-0.9.6.3.zip](http://42.121.19.155/jstorm/jstorm-0.9.6.3.zip)
