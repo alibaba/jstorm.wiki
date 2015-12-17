@@ -23,6 +23,7 @@
 * [源码编译](https://github.com/alibaba/jstorm/wiki/Build-JStorm)
 * [资源分组](资源分组)
 * [和Storm编程方式区别](和Storm编程方式区别)
+* [限流降级](Backpressure)
 
 # API 介绍
 * [调度定制化，0.9.5及以上版本](https://github.com/alibaba/jstorm/wiki/%E8%B0%83%E5%BA%A6%E5%AE%9A%E5%88%B6%E5%8C%96%E6%8E%A5%E5%8F%A3(0.9.5-%E5%8F%8A%E9%AB%98%E7%89%88%E6%9C%AC))
