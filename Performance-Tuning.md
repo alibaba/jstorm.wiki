@@ -13,7 +13,7 @@ SpoutA's max throughpout is (parallelism * (1000/"NextTuple: Time(ms)"))
 BoltA's max throughpout is (parallel * (1000/max("Deserialize: Time(ms)", "Execute: Time(ms)", "Serialize: Time(ms)"))) 
 Acker's max throughpout is (parallel * (1000/max("Deserialize: Time(ms)", "Execute: Time(ms)", "Serialize: Time(ms)"))) 
 
-In this method, we can find out which component's throughpout is the bottleneck of topology, so the simplest improving throughpout's method is enlarge the bottleneck component's parallelism.
+In this method, we can find out which component's throughpout is the bottleneck of topology, so the simplest improving throughpout's method is enlarge the bottleneck component's parallelism.  
 
 Another easy solution to find out bottleneck component is finding out whose queues are full, if most of one component's queues are full, please enlarge the component's parallelism.
 
