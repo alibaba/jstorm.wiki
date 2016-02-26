@@ -4,6 +4,7 @@
 * [How to Install](https://github.com/alibaba/jstorm/wiki/How-to-Install)
 * [Multi-cluster Management with Single Web UI](https://github.com/alibaba/jstorm/wiki/Multi-cluster-Management-with-Single-Web-UI)
 * [Downloads] (https://github.com/alibaba/jstorm/wiki/Downloads)
+* [JStorm Configuration] (https://github.com/alibaba/jstorm/wiki/JStorm-Configuration)
 * [Basic conception](https://github.com/alibaba/jstorm/wiki/Basic-conception)
 * [Application examples](https://github.com/alibaba/jstorm/wiki/Application-examples)
 * [Difference between Storm and JStorm](https://github.com/alibaba/jstorm/wiki/Difference-between-Storm-and-JStorm)
