@@ -4,7 +4,7 @@
 * [单Web-UI-管理多集群](https://github.com/alibaba/jstorm/wiki/%E5%8D%95Web-UI-%E7%AE%A1%E7%90%86%E5%A4%9A%E9%9B%86%E7%BE%A4)
 * [升级](upgrade_chinese)
 * [下载](https://github.com/alibaba/jstorm/wiki/Downloads)
-* [从JStorm 0.9.x迁移至2.x](https://github.com/alibaba/jstorm/wiki/JStorm_upgrade_guide)
+* [从JStorm 0.9.x迁移至2.x](https://github.com/alibaba/jstorm/wiki/Migration-Guide-From-JStorm0.9.x-To-2.x)
 * [JStorm 配置](https://github.com/alibaba/jstorm/wiki/JStorm-Configuration)
 * [基本概念](https://github.com/alibaba/jstorm/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
 * [应用例子](https://github.com/alibaba/jstorm/wiki/%E5%BA%94%E7%94%A8%E4%BE%8B%E5%AD%90)
