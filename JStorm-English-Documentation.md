@@ -3,7 +3,7 @@
 * [Description & Scenarios](https://github.com/alibaba/jstorm/wiki/Description-&-Scenarios)
 * [How to Install](https://github.com/alibaba/jstorm/wiki/How-to-Install)
 * [Multi-cluster Management with Single Web UI](https://github.com/alibaba/jstorm/wiki/Multi-cluster-Management-with-Single-Web-UI)
-* [Upgrade](https://github.com/alibaba/jstorm/wiki/upgrade_guide_en)
+* [Upgrade Guide](https://github.com/alibaba/jstorm/wiki/upgrade_guide_en)
 * [Downloads] (https://github.com/alibaba/jstorm/wiki/Downloads)
 * [Migrate from JStorm 0.9.x to 2.x](https://github.com/alibaba/jstorm/wiki/Migration-Guide-From-JStorm0.9.x-To-2.x_en)
 * [JStorm Configuration] (https://github.com/alibaba/jstorm/wiki/JStorm-Configuration)
