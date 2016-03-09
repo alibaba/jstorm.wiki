@@ -1,12 +1,17 @@
 ### Current Stable Release
 
-[jstorm-2.1.0.tar.bz2](http://42.121.19.155/jstorm/jstorm-2.1.0.tar.bz2)
+[jstorm-2.1.1.zip](http://42.121.19.155/jstorm/jstorm-2.1.1.zip)
 
-[taobao-jstorm-2.1.0-224804.noarch.rpm](http://42.121.19.155/jstorm/taobao-jstorm-2.1.0-224804.noarch.rpm)
+[taobao-jstorm-2.1.1.rpm](http://42.121.19.155/jstorm/taobao-jstorm-2.1.1-b515985.noarch.rpm)
 
 **JStorm  will be installed in '/home/admin/jstorm' through rpm package, please start JStorm under user 'admin'**. 
 
 ### Old Release
+
+[jstorm-2.1.0.tar.bz2](http://42.121.19.155/jstorm/jstorm-2.1.0.tar.bz2)
+
+[taobao-jstorm-2.1.0-224804.noarch.rpm](http://42.121.19.155/jstorm/taobao-jstorm-2.1.0-224804.noarch.rpm)
+
 [JStorm-0.9.6.3.zip](http://42.121.19.155/jstorm/jstorm-0.9.6.3.zip)
 
 [taobao-jstorm-0.9.6.3-5.noarch.x86_64.rpm](http://42.121.19.155/jstorm/taobao-jstorm-0.9.6.3-5.noarch.x86_64.rpm)
