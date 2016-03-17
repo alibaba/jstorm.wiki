@@ -9,6 +9,7 @@
 * [JStorm 配置](https://github.com/alibaba/jstorm/wiki/JStorm-Configuration)
 * [基本概念](https://github.com/alibaba/jstorm/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
 * [应用例子](https://github.com/alibaba/jstorm/wiki/%E5%BA%94%E7%94%A8%E4%BE%8B%E5%AD%90)
+* [JStorm任务的动态伸缩](scale_in_out_cn)
 * [和Storm的区别](https://github.com/alibaba/jstorm/wiki/JStorm-vs-Storm-vs-flume-vs-S4-%E9%80%89%E5%9E%8B)
 * [性能测试](https://github.com/alibaba/jstorm/wiki/0.9.0-%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)
 * [资源硬隔离](https://github.com/alibaba/jstorm/wiki/%E8%B5%84%E6%BA%90%E7%A1%AC%E9%9A%94%E7%A6%BB)
