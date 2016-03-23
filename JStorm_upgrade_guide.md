@@ -19,7 +19,7 @@ JStorm 2.x系列是一个全新的版本，它拥有0.9.x的所有feature，同�
 
 ### 1.集群重新安装
 
-见：https://github.com/alibaba/jstorm/wiki/JStorm_upgrade_guide
+见：https://github.com/alibaba/jstorm/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85
 
 
 ### 2.代码修改：
