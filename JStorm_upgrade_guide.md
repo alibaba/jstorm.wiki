@@ -21,6 +21,11 @@ JStorm 2.x系列是一个全新的版本，它拥有0.9.x的所有feature，同�
 
 见：https://github.com/alibaba/jstorm/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85
 
+**重新安装中有几点需要注意的：**
+1. zk的root，建议换一个路径，因为zk中的数据结构是不兼容的，如果沿用之前的root，可能会导致数据反序列化失败，supervisor无法起来，或者其他错误
+
+2. cluster-data数据（即jstorm.local.dir中的数据），建议清一下，同样是由于数据不兼容，可能会出现一些错误
+
 
 ### 2.代码修改：
 
