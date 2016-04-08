@@ -33,13 +33,9 @@ JStorm rebalance
    topology.acker.executors: 4
 
    topology.spout.parallelism:
-        {
-            "SequenceSpout" : 2
-        }
+     SequenceSpout : 2
    topology.bolt.parallelism:
-        {
-            "Total" : 8
-        }
+     Total : 8
    ```
 
 #### 2. API接口
