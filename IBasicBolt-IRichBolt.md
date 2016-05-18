@@ -9,4 +9,4 @@ There are two interfaces in IRichBolt:
 </br>
 IBasicBolt will wrapper the first interface.</br>
 
-IBatchBolt will wrapper the second interface.</br>
+IRichBolt will wrapper the second interface.</br>
