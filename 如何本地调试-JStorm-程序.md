@@ -47,10 +47,6 @@ JStorm 提供了两种运行模式：本地模式和分布式模式。本地模�
 
 3. Re-import 项目， 然后运行main class就可以了。
 
-	运行后的截图如下：
-
-![image](http://aligitlab.oss-cn-hangzhou-zmf.aliyuncs.com/uploads/aloha/jstorm-guide/c751fb9cc3/image.png)
-
 	为了更好的代码组织，建议将本地运行和集群运行写成两个方法，根据参数/配置来调用不同的运行方式。更多可以参照[SequenceTopology的例子](http://gitlab.alibaba-inc.com/weiyue.wy/jstorm-sequence-test/blob/seq-test-for-asm-merge/src/main/java/com/alipay/dw/jstorm/example/sequence/SequenceTopology.java)
 
 4. 注意点
