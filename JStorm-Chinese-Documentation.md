@@ -13,6 +13,7 @@
 * [性能测试](https://github.com/alibaba/jstorm/wiki/0.9.0-%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)
 * [资源硬隔离](https://github.com/alibaba/jstorm/wiki/%E8%B5%84%E6%BA%90%E7%A1%AC%E9%9A%94%E7%A6%BB)
 * [自定义日志](user_define_log_cn)
+* [如何本地调试 JStorm 程序](https://github.com/alibaba/jstorm/wiki/%E5%A6%82%E4%BD%95%E6%9C%AC%E5%9C%B0%E8%B0%83%E8%AF%95-JStorm-%E7%A8%8B%E5%BA%8F)
 
 #进阶阶段
 * [数据流分流和合并](https://github.com/alibaba/jstorm/wiki/%E6%95%B0%E6%8D%AE%E6%B5%81%E5%88%86%E6%B5%81%E5%92%8C%E5%90%88%E5%B9%B6)
