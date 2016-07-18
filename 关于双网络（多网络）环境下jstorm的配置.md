@@ -40,7 +40,7 @@ workernode10-10g
 
 jstorm list时就可以看到supervisor都是workernode1-10g……workernode10-10g
 UI中也可以一目了然。
-观察日志也可以发现节点间通信都是绑定的xxx-10g:xxx端口，从而实现乐tuple走万兆网。
+观察日志也可以发现节点间通信都是绑定的xxx-10g:xxx端口，从而实现了tuple走万兆网。
 
 
 by yanghl
