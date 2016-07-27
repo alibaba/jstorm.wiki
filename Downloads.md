@@ -1,6 +1,6 @@
 ### Current Stable Release
 
-[jstorm-2.1.1.zip](http://42.121.19.155/jstorm/jstorm-2.1.1.zip)
+[jstorm-2.1.1.zip](https://github.com/alibaba/jstorm/releases/download/2.1.1/jstorm-2.1.1.zip)
 
 [taobao-jstorm-2.1.1.rpm](http://42.121.19.155/jstorm/taobao-jstorm-2.1.1-b515985.noarch.rpm)
 
