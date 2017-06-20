@@ -1,4 +1,4 @@
-![jstorm](http://42.121.19.155/jstorm/jstorm-small.jpg)
+![jstorm](http://jstorm.io/img/jstorm-small.jpg)
 
 JStorm is a distributed and fault-tolerant realtime computation system. Inspired by Apache Storm, JStorm has been completely rewritten in Java and provides many more enhanced features. JStorm has been widely used in many enterprise environments and proved robust and stable.
 
@@ -7,7 +7,8 @@ Chinese Documentation and tutorials can be found on the [中文文档](https://g
 
 English Document and tutorials can be found on the [English JStorm Documentation](https://github.com/alibaba/jstorm/wiki/JStorm-English-Documentation)
 
-#PPT Introduction
+# PPT Introduction
+
 [JStorm Chinese introduction](http://42.121.19.155/jstorm/JStorm-introduce.pptx)
 
 
