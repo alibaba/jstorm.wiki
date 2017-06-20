@@ -18,7 +18,7 @@ English Document and tutorials can be found on the [English JStorm Documentation
 
 
 
-# Comitter
+# Committer
 封仲淹([@longdafeng](https://github.com/longdafeng))<br/>
 陈昱([@cycyyy](https://github.com/cycyyy))<br/>
 刘键([@bastiliu](https://github.com/bastiliu))<br/>
