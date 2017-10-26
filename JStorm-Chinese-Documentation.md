@@ -15,7 +15,7 @@
 * [自定义日志](user_define_log_cn)
 * [如何本地调试 JStorm 程序](https://github.com/alibaba/jstorm/wiki/%E5%A6%82%E4%BD%95%E6%9C%AC%E5%9C%B0%E8%B0%83%E8%AF%95-JStorm-%E7%A8%8B%E5%BA%8F)
 
-#进阶阶段
+# 进阶阶段
 * [数据流分流和合并](https://github.com/alibaba/jstorm/wiki/%E6%95%B0%E6%8D%AE%E6%B5%81%E5%88%86%E6%B5%81%E5%92%8C%E5%90%88%E5%B9%B6)
 * [事务](https://github.com/alibaba/jstorm/wiki/%E4%BA%8B%E5%8A%A1)
 * [JStorm架构](https://github.com/alibaba/jstorm/wiki/JStorm%E6%9E%B6%E6%9E%84)
